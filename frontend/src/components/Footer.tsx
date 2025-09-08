@@ -27,7 +27,7 @@ const Footer: React.FC = () => {
         gap: '16px'
       }}>
         <Text style={{ color: 'rgba(255, 255, 255, 0.65)' }}>
-          <CopyrightOutlined /> 2025 DMALL. {t.allRightsReserved}.
+          <CopyrightOutlined /> 2025 Retail Forecasting. {t.allRightsReserved}.
         </Text>
         <Text style={{ color: 'rgba(255, 255, 255, 0.65)' }}>
           {t.poweredByAzure}

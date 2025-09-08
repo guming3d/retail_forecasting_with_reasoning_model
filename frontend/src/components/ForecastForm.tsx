@@ -143,16 +143,16 @@ const ForecastForm: React.FC<ForecastFormProps> = ({ onSubmit, loading }) => {
   }, [handleDataFileChange]);
 
   return (
-    <div className="dmall-professional-card" style={{ maxWidth: 800, margin: '0 auto' }}>
+    <div className="brand-professional-card" style={{ maxWidth: 800, margin: '0 auto' }}>
       <div style={{ padding: '24px 24px 0' }}>
-        <h2 className="dmall-section-title">
+        <h2 className="brand-section-title">
           <RocketOutlined /> {t.createNewForecast}
         </h2>
       </div>
 
-      {/* <div className="dmall-feature-highlight" style={{ margin: '0 24px 24px' }}>
+      {/* <div className="brand-feature-highlight" style={{ margin: '0 24px 24px' }}>
         <h4>Smart Data Analysis</h4>
-        <div className="dmall-text-secondary">
+        <div className="brand-text-secondary">
           <p><strong>Smart Data Analysis:</strong> When you select a data file, we automatically extract:</p>
           <ul style={{ marginLeft: '20px', marginBottom: '8px' }}>
             <li>Unique product codes and names</li>
@@ -168,7 +168,7 @@ const ForecastForm: React.FC<ForecastFormProps> = ({ onSubmit, loading }) => {
         </div>
       </div> */}
 
-      <div className="dmall-form-section" style={{ margin: '0 24px 24px' }}>
+      <div className="brand-form-section" style={{ margin: '0 24px 24px' }}>
         <Form<FormValues>
           form={form}
           layout="vertical"
@@ -388,7 +388,7 @@ const ForecastForm: React.FC<ForecastFormProps> = ({ onSubmit, loading }) => {
         <Form.Item style={{ textAlign: 'center', marginBottom: 0 }}>
           <button 
             type="submit" 
-            className="dmall-pro-button"
+            className="brand-pro-button"
             disabled={loading}
             style={{ minWidth: 200 }}
           >
@@ -400,7 +400,7 @@ const ForecastForm: React.FC<ForecastFormProps> = ({ onSubmit, loading }) => {
       </div>
 
       <div style={{ textAlign: 'center', padding: '16px 24px 24px', borderTop: '1px solid #eaecf0' }}>
-        <Text type="secondary" className="dmall-text-secondary">
+        <Text type="secondary" className="brand-text-secondary">
           The forecast will use advanced AI models to analyze historical data and predict future sales patterns
         </Text>
       </div>

@@ -36,7 +36,7 @@ logger = logging.getLogger(__name__)
 
 # Create FastAPI app
 app = FastAPI(
-    title="Dmall sales Forecasting API",
+    title="Retail Sales Forecasting API",
     description="API for triggering sales forecasting and retrieving results",
     version="1.0.0"
 )

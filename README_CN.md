@@ -324,7 +324,7 @@ python forecast_backtester.py \
 ### 项目结构
 
 ```
-dmall_promotion_forecasting/
+retail_forecasting_with_reasoning_model/
 ├── backend/                 # Python后端
 │   ├── api/                # FastAPI应用程序
 │   │   ├── main.py         # API端点

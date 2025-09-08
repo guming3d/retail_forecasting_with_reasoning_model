@@ -324,7 +324,7 @@ python forecast_backtester.py \
 ### Project Structure
 
 ```
-dmall_promotion_forecasting/
+retail_forecasting_with_reasoning_model/
 ├── backend/                 # Python backend
 │   ├── api/                # FastAPI application
 │   │   ├── main.py         # API endpoints

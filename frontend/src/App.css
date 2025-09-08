@@ -37,7 +37,7 @@
 }
 
 /* Modern Corporate Tab Styling */
-.dmall-modern-tabs .ant-tabs-tab {
+.brand-modern-tabs .ant-tabs-tab {
   background: transparent;
   border: none;
   border-radius: 8px;
@@ -49,19 +49,19 @@
   font-size: 14px;
 }
 
-.dmall-modern-tabs .ant-tabs-tab:hover {
-  background: var(--dmall-secondary);
-  color: var(--dmall-primary);
+.brand-modern-tabs .ant-tabs-tab:hover {
+  background: var(--brand-secondary);
+  color: var(--brand-primary);
 }
 
-.dmall-modern-tabs .ant-tabs-tab-active {
-  background: var(--dmall-primary);
+.brand-modern-tabs .ant-tabs-tab-active {
+  background: var(--brand-primary);
   color: #ffffff;
   font-weight: 600;
   box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
 }
 
-.dmall-modern-tabs .ant-tabs-content-holder {
+.brand-modern-tabs .ant-tabs-content-holder {
   background: #ffffff;
   border-radius: 12px;
   padding: 0;
@@ -69,14 +69,14 @@
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.1), 0 1px 2px rgba(16, 24, 40, 0.06);
 }
 
-/* DMALL Corporate color scheme - matching dmallplus.com */
+/* Brand color scheme */
 :root {
-  --dmall-primary: #0a63ff;
-  --dmall-primary-light: #4785ff;
-  --dmall-primary-dark: #0047d6;
-  --dmall-secondary: #f8fafe;
-  --dmall-accent: #00c6ff;
-  --dmall-neutral: #f5f7fa;
+  --brand-primary: #0a63ff;
+  --brand-primary-light: #4785ff;
+  --brand-primary-dark: #0047d6;
+  --brand-secondary: #f8fafe;
+  --brand-accent: #00c6ff;
+  --brand-neutral: #f5f7fa;
   --success-color: #00b96b;
   --warning-color: #ff9500;
   --error-color: #ff4d4f;
@@ -96,7 +96,7 @@
 }
 
 .ant-btn-primary {
-  background: var(--dmall-primary);
+  background: var(--brand-primary);
   border: none;
   border-radius: 8px;
   font-weight: 600;
@@ -108,7 +108,7 @@
 }
 
 .ant-btn-primary:hover {
-  background: var(--dmall-primary-dark);
+  background: var(--brand-primary-dark);
   box-shadow: 0 4px 8px rgba(10, 99, 255, 0.24);
   transform: translateY(-1px);
 }
@@ -122,14 +122,14 @@
 }
 
 .ant-input:focus, .ant-select-selector:focus, .ant-select-focused .ant-select-selector {
-  border-color: var(--dmall-primary);
+  border-color: var(--brand-primary);
   box-shadow: 0 0 0 3px rgba(10, 99, 255, 0.1);
   outline: none;
 }
 
 /* Loading states */
 .ant-spin-dot-item {
-  background-color: var(--dmall-primary);
+  background-color: var(--brand-primary);
 }
 
 /* Modern Corporate Card styling */
@@ -144,7 +144,7 @@
 .ant-card:hover {
   box-shadow: 0 4px 6px rgba(16, 24, 40, 0.1), 0 2px 4px rgba(16, 24, 40, 0.06);
   transform: translateY(-1px);
-  border-color: var(--dmall-primary);
+  border-color: var(--brand-primary);
 }
 
 .ant-card-head {
@@ -175,7 +175,7 @@
   border: 1px solid rgba(255, 149, 0, 0.2);
 }
 .status-running { 
-  color: var(--dmall-primary); 
+  color: var(--brand-primary); 
   background: rgba(10, 99, 255, 0.1);
   padding: 6px 12px;
   border-radius: 6px;
@@ -210,7 +210,7 @@
 }
 
 .ant-alert-info {
-  background: var(--dmall-secondary);
+  background: var(--brand-secondary);
   border-color: rgba(10, 99, 255, 0.2);
 }
 
@@ -239,7 +239,7 @@
 }
 
 .ant-table-tbody > tr:hover > td {
-  background: var(--dmall-secondary);
+  background: var(--brand-secondary);
 }
 
 .ant-input-number, .ant-picker {
@@ -249,23 +249,23 @@
 }
 
 .ant-input-number:focus, .ant-picker:focus {
-  border-color: var(--dmall-primary);
+  border-color: var(--brand-primary);
   box-shadow: 0 0 0 3px rgba(10, 99, 255, 0.1);
 }
 
 /* Modern accent elements */
-.dmall-accent-dot {
+.brand-accent-dot {
   width: 6px;
   height: 6px;
-  background: var(--dmall-primary);
+  background: var(--brand-primary);
   border-radius: 50%;
   display: inline-block;
   margin-right: 8px;
 }
 
-/* Professional Enhancement for DMALL */
-.dmall-header-badge {
-  background: linear-gradient(135deg, var(--dmall-primary), var(--dmall-primary-light));
+/* Professional Enhancement */
+.brand-header-badge {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-primary-light));
   color: white;
   padding: 4px 12px;
   border-radius: 20px;
@@ -276,7 +276,7 @@
   box-shadow: 0 2px 4px rgba(10, 99, 255, 0.2);
 }
 
-.dmall-professional-card {
+.brand-professional-card {
   background: #ffffff;
   border-radius: 16px;
   border: 1px solid var(--border-color);
@@ -285,13 +285,13 @@
   overflow: hidden;
 }
 
-.dmall-professional-card:hover {
-  border-color: var(--dmall-primary);
+.brand-professional-card:hover {
+  border-color: var(--brand-primary);
   box-shadow: 0 8px 25px rgba(10, 99, 255, 0.12), 0 4px 10px rgba(10, 99, 255, 0.08);
   transform: translateY(-2px);
 }
 
-.dmall-section-title {
+.brand-section-title {
   font-size: 20px;
   font-weight: 700;
   color: var(--text-primary);
@@ -300,7 +300,7 @@
   padding-left: 16px;
 }
 
-.dmall-section-title::before {
+.brand-section-title::before {
   content: '';
   position: absolute;
   left: 0;
@@ -308,11 +308,11 @@
   transform: translateY(-50%);
   width: 4px;
   height: 24px;
-  background: linear-gradient(135deg, var(--dmall-primary), var(--dmall-primary-light));
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-primary-light));
   border-radius: 2px;
 }
 
-.dmall-form-section {
+.brand-form-section {
   padding: 24px;
   background: #ffffff;
   border-radius: 12px;
@@ -321,16 +321,16 @@
   box-shadow: 0 1px 3px rgba(16, 24, 40, 0.1), 0 1px 2px rgba(16, 24, 40, 0.06);
 }
 
-.dmall-feature-highlight {
-  background: linear-gradient(135deg, var(--dmall-secondary), rgba(10, 99, 255, 0.04));
+.brand-feature-highlight {
+  background: linear-gradient(135deg, var(--brand-secondary), rgba(10, 99, 255, 0.04));
   border: 1px solid rgba(10, 99, 255, 0.1);
   border-radius: 12px;
   padding: 16px;
   margin-bottom: 24px;
 }
 
-.dmall-feature-highlight h4 {
-  color: var(--dmall-primary);
+.brand-feature-highlight h4 {
+  color: var(--brand-primary);
   font-weight: 600;
   margin-bottom: 8px;
   display: flex;
@@ -338,14 +338,14 @@
   gap: 8px;
 }
 
-.dmall-feature-highlight h4::before {
+.brand-feature-highlight h4::before {
   content: '✦';
-  color: var(--dmall-primary);
+  color: var(--brand-primary);
   font-size: 16px;
 }
 
-.dmall-pro-button {
-  background: linear-gradient(135deg, var(--dmall-primary), var(--dmall-primary-light));
+.brand-pro-button {
+  background: linear-gradient(135deg, var(--brand-primary), var(--brand-primary-light));
   border: none;
   border-radius: 12px;
   padding: 12px 32px;
@@ -358,13 +358,13 @@
   overflow: hidden;
 }
 
-.dmall-pro-button:hover {
+.brand-pro-button:hover {
   transform: translateY(-2px);
   box-shadow: 0 6px 20px rgba(10, 99, 255, 0.4);
-  background: linear-gradient(135deg, var(--dmall-primary-dark), var(--dmall-primary));
+  background: linear-gradient(135deg, var(--brand-primary-dark), var(--brand-primary));
 }
 
-.dmall-pro-button::before {
+.brand-pro-button::before {
   content: '';
   position: absolute;
   top: 0;
@@ -375,28 +375,28 @@
   transition: left 0.5s ease;
 }
 
-.dmall-pro-button:hover::before {
+.brand-pro-button:hover::before {
   left: 100%;
 }
 
 /* Enhanced Typography */
-.dmall-text-primary {
+.brand-text-primary {
   color: var(--text-primary);
   font-weight: 500;
 }
 
-.dmall-text-secondary {
+.brand-text-secondary {
   color: var(--text-secondary);
   font-weight: 400;
 }
 
-.dmall-text-accent {
-  color: var(--dmall-primary);
+.brand-text-accent {
+  color: var(--brand-primary);
   font-weight: 600;
 }
 
 /* Status Indicators Enhancement */
-.dmall-status-indicator {
+.brand-status-indicator {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -408,7 +408,7 @@
   letter-spacing: 0.5px;
 }
 
-.dmall-status-indicator::before {
+.brand-status-indicator::before {
   content: '';
   width: 6px;
   height: 6px;
@@ -437,11 +437,11 @@
     font-size: 18px;
   }
   
-  .dmall-section-title {
+  .brand-section-title {
     font-size: 18px;
   }
   
-  .dmall-pro-button {
+  .brand-pro-button {
     padding: 10px 24px;
     font-size: 14px;
   }
