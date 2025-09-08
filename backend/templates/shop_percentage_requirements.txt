@@ -1,0 +1,7 @@
+### Forecast Requirements
+Please analyze the sales percentage for each shop during the promotion period based on historical data, and return the forecast results in the following JSON format:
+
+Important Notes:
+1. The sum of all shops' predicted_percentage must equal 100
+2. Please provide predicted percentages for all shops that appear in the historical data (not just the example shops)
+3. In analysis_summary, explain the main basis and considerations for the forecast

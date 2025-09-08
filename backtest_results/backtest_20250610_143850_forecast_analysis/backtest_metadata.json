@@ -1,0 +1,240 @@
+{
+  "timestamp": "2025-06-10T14:42:52.770950",
+  "data_path": "merged_by_product.csv",
+  "lookback_period": 365,
+  "test_window_days": 14,
+  "num_products": 10,
+  "products": [
+    {
+      "category": "啤酒",
+      "goods_name": "雪花8度勇闯天涯礼盒装 500ml*6",
+      "sale_price": 19.9,
+      "original_price": 29.4
+    },
+    {
+      "category": "家居清洁",
+      "goods_name": "唯本生活600g*2香氛洁厕啫喱",
+      "sale_price": 15.9,
+      "original_price": 19.9
+    },
+    {
+      "category": "家居清洁",
+      "goods_name": "威猛先生厨房重油污 500g+500g",
+      "sale_price": 22.9,
+      "original_price": 29.9
+    },
+    {
+      "category": "家居清洁",
+      "goods_name": "家安空调清洁剂挂壁机专用 初夏紫藤 360ml",
+      "sale_price": 26.9,
+      "original_price": 35.9
+    },
+    {
+      "category": "家居清洁用品",
+      "goods_name": "白猫生姜洗洁精 1.5kg 新老包装随机",
+      "sale_price": 10.9,
+      "original_price": 19.9
+    },
+    {
+      "category": "果汁饮料",
+      "goods_name": "信远斋桂花酸梅汤 500ml",
+      "sale_price": 3.3,
+      "original_price": 4.0
+    },
+    {
+      "category": "水饺/馄饨",
+      "goods_name": "三全珍味三鲜上汤小云吞 400g",
+      "sale_price": 8.45,
+      "original_price": 16.9
+    },
+    {
+      "category": "水饺/馄饨",
+      "goods_name": "三全荠菜猪肉上汤小云吞 400g",
+      "sale_price": 8.45,
+      "original_price": 16.9
+    },
+    {
+      "category": "沐浴用品",
+      "goods_name": "三个魔发匠蜕唤美臻郁香氛沐浴露1L（雪松秘境）",
+      "sale_price": 19.9,
+      "original_price": 59.0
+    },
+    {
+      "category": "纸品",
+      "goods_name": "心相印3包棉柔系列80片装洗脸巾",
+      "sale_price": 26.9,
+      "original_price": 35.9
+    }
+  ],
+  "log_file_path": null,
+  "output_directory": "backtest_results/backtest_20250610_143850_forecast_analysis",
+  "test_start_date": "2025-05-14",
+  "summary": {
+    "overall_metrics": {
+      "total_windows": 10,
+      "total_products": 10,
+      "average_MAE": 617.0380605511367,
+      "average_MSE": 892159.7604404672,
+      "average_MAPE": 34.23401178804619,
+      "median_MAPE": 27.692004737804755
+    },
+    "product_metrics": [
+      {
+        "goods_name": "三个魔发匠蜕唤美臻郁香氛沐浴露1L（雪松秘境）",
+        "MAE": 2236.9636545926332,
+        "MSE": 5004006.39196843,
+        "MAPE": 95.47581543605165,
+        "actual_sales": 2342.9636545926332,
+        "predicted_sales": 106.0,
+        "count": 1
+      },
+      {
+        "goods_name": "三全珍味三鲜上汤小云吞 400g",
+        "MAE": 1604.6047090291977,
+        "MSE": 2574756.272238676,
+        "MAPE": 97.22547790870941,
+        "actual_sales": 1650.3952909708023,
+        "predicted_sales": 3255.0,
+        "count": 1
+      },
+      {
+        "goods_name": "三全荠菜猪肉上汤小云吞 400g",
+        "MAE": 821.9523307830095,
+        "MSE": 675605.6340796219,
+        "MAPE": 28.460483514313246,
+        "actual_sales": 2888.0476692169905,
+        "predicted_sales": 3710.0,
+        "count": 1
+      },
+      {
+        "goods_name": "信远斋桂花酸梅汤 500ml",
+        "MAE": 115.39956131577492,
+        "MSE": 13317.058751873295,
+        "MAPE": 3.277093647182024,
+        "actual_sales": 3521.399561315775,
+        "predicted_sales": 3406.0,
+        "count": 1
+      },
+      {
+        "goods_name": "唯本生活600g*2香氛洁厕啫喱",
+        "MAE": 168.2143316268921,
+        "MSE": 28296.061364682027,
+        "MAPE": 26.923525961296264,
+        "actual_sales": 624.7856683731079,
+        "predicted_sales": 793.0,
+        "count": 1
+      },
+      {
+        "goods_name": "威猛先生厨房重油污 500g+500g",
+        "MAE": 30.02926716208458,
+        "MSE": 901.7568862918513,
+        "MAPE": 8.249135405015116,
+        "actual_sales": 364.0292671620846,
+        "predicted_sales": 334.0,
+        "count": 1
+      },
+      {
+        "goods_name": "家安空调清洁剂挂壁机专用 初夏紫藤 360ml",
+        "MAE": 0.8469478785991669,
+        "MSE": 0.7173207090636291,
+        "MAPE": 1.4151897609168291,
+        "actual_sales": 59.84694787859917,
+        "predicted_sales": 59.0,
+        "count": 1
+      },
+      {
+        "goods_name": "心相印3包棉柔系列80片装洗脸巾",
+        "MAE": 93.20494729280472,
+        "MSE": 8687.162199854505,
+        "MAPE": 14.203633739325621,
+        "actual_sales": 656.2049472928047,
+        "predicted_sales": 563.0,
+        "count": 1
+      },
+      {
+        "goods_name": "白猫生姜洗洁精 1.5kg 新老包装随机",
+        "MAE": 626.8639245629311,
+        "MSE": 392958.3799184401,
+        "MAPE": 30.954163138278997,
+        "actual_sales": 2025.136075437069,
+        "predicted_sales": 2652.0,
+        "count": 1
+      },
+      {
+        "goods_name": "雪花8度勇闯天涯礼盒装 500ml*6",
+        "MAE": 472.3009312674403,
+        "MSE": 223068.16967609138,
+        "MAPE": 36.1555993693727,
+        "actual_sales": 1306.3009312674403,
+        "predicted_sales": 834.0,
+        "count": 1
+      }
+    ],
+    "category_metrics": [
+      {
+        "category": "啤酒",
+        "MAE": 472.3009312674403,
+        "MSE": 223068.16967609138,
+        "MAPE": 36.1555993693727,
+        "actual_sales": 1306.3009312674403,
+        "predicted_sales": 834.0,
+        "count": 1
+      },
+      {
+        "category": "家居清洁",
+        "MAE": 66.36351555585861,
+        "MSE": 9732.845190560982,
+        "MAPE": 12.195950375742735,
+        "actual_sales": 1048.6618834137917,
+        "predicted_sales": 1186.0,
+        "count": 3
+      },
+      {
+        "category": "家居清洁用品",
+        "MAE": 626.8639245629311,
+        "MSE": 392958.3799184401,
+        "MAPE": 30.954163138278997,
+        "actual_sales": 2025.136075437069,
+        "predicted_sales": 2652.0,
+        "count": 1
+      },
+      {
+        "category": "果汁饮料",
+        "MAE": 115.39956131577492,
+        "MSE": 13317.058751873295,
+        "MAPE": 3.277093647182024,
+        "actual_sales": 3521.399561315775,
+        "predicted_sales": 3406.0,
+        "count": 1
+      },
+      {
+        "category": "水饺/馄饨",
+        "MAE": 1213.2785199061036,
+        "MSE": 1625180.9531591488,
+        "MAPE": 62.84298071151133,
+        "actual_sales": 4538.442960187793,
+        "predicted_sales": 6965.0,
+        "count": 2
+      },
+      {
+        "category": "沐浴用品",
+        "MAE": 2236.9636545926332,
+        "MSE": 5004006.39196843,
+        "MAPE": 95.47581543605165,
+        "actual_sales": 2342.9636545926332,
+        "predicted_sales": 106.0,
+        "count": 1
+      },
+      {
+        "category": "纸品",
+        "MAE": 93.20494729280472,
+        "MSE": 8687.162199854505,
+        "MAPE": 14.203633739325621,
+        "actual_sales": 656.2049472928047,
+        "predicted_sales": 563.0,
+        "count": 1
+      }
+    ],
+    "output_directory": "backtest_results/backtest_20250610_143850_forecast_analysis"
+  }
+}

@@ -1,0 +1,209 @@
+/* ForecastResults.css - Custom styles for forecast results component */
+
+/* Enhanced tab styling with better contrast */
+.forecast-results-tabs .ant-tabs-tab {
+  padding: 8px 16px !important;
+  margin-right: 0 !important;
+  min-width: auto !important;
+  flex-shrink: 0;
+  border-radius: 6px 6px 0 0 !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  transition: all 0.2s ease !important;
+}
+
+.forecast-results-tabs .ant-tabs-tab:hover {
+  background: #f0f8ff !important;
+  border-color: #d6e4ff !important;
+}
+
+.forecast-results-tabs .ant-tabs-tab-active {
+  background: #1890ff !important;
+  border-color: #1890ff !important;
+  box-shadow: 0 2px 8px rgba(24, 144, 255, 0.2) !important;
+}
+
+.forecast-results-tabs .ant-tabs-nav-list {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.forecast-results-tabs .ant-tabs-nav-list::-webkit-scrollbar {
+  display: none;
+}
+
+.forecast-results-tabs .ant-tabs-nav {
+  margin-bottom: 0 !important;
+}
+
+.forecast-results-tabs .ant-tabs-nav-wrap {
+  padding: 0 !important;
+}
+
+.forecast-results-tabs .ant-tabs-tab .ant-tabs-tab-btn {
+  font-weight: 500;
+  font-size: 13px;
+  padding: 0 !important;
+  margin: 0 !important;
+  color: #595959 !important;
+  transition: color 0.2s ease !important;
+}
+
+.forecast-results-tabs .ant-tabs-tab:hover .ant-tabs-tab-btn {
+  color: #1890ff !important;
+}
+
+.forecast-results-tabs .ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.forecast-results-tabs .ant-tabs-tab-active .ant-tabs-tab-btn .anticon {
+  color: #ffffff !important;
+}
+
+.forecast-results-tabs .ant-tabs-ink-bar {
+  display: none !important;
+}
+
+/* Improve tab bar spacing on mobile with enhanced styling */
+@media (max-width: 768px) {
+  .forecast-results-tabs .ant-tabs-tab {
+    padding: 6px 12px !important;
+    margin-right: 2px !important;
+  }
+  
+  .forecast-results-tabs .ant-tabs-tab .ant-tabs-tab-btn {
+    font-size: 12px;
+  }
+  
+  .forecast-results-tabs .ant-tabs-nav-wrap {
+    padding: 0 4px;
+  }
+  
+  .forecast-results-tabs {
+    overflow-x: auto;
+  }
+}
+
+/* Improve small screen layout with better contrast */
+@media (max-width: 576px) {
+  .forecast-results-tabs .ant-tabs-tab {
+    padding: 4px 8px !important;
+    margin-right: 1px !important;
+  }
+  
+  .forecast-results-tabs .ant-tabs-tab .ant-tabs-tab-btn {
+    font-size: 11px;
+  }
+  
+  .forecast-results-tabs .ant-tabs-tab-active {
+    background: #1890ff !important;
+  }
+  
+  .forecast-results-tabs .ant-tabs-tab-active .ant-tabs-tab-btn {
+    color: #ffffff !important;
+  }
+}
+
+/* Chart container improvements */
+.forecast-chart-container {
+  width: 100%;
+  height: 500px;
+  margin: 16px 0;
+}
+
+@media (max-width: 768px) {
+  .forecast-chart-container {
+    height: 400px;
+  }
+}
+
+@media (max-width: 576px) {
+  .forecast-chart-container {
+    height: 300px;
+  }
+}
+
+/* Statistics card improvements */
+.forecast-stats-row .ant-col {
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .forecast-stats-row .ant-col {
+    margin-bottom: 12px;
+  }
+}
+
+/* Table responsiveness */
+.forecast-table-container {
+  overflow-x: auto;
+}
+
+@media (max-width: 768px) {
+  .forecast-table-container .ant-table {
+    font-size: 12px;
+  }
+  
+  .forecast-table-container .ant-table-thead th {
+    padding: 8px 4px;
+  }
+  
+  .forecast-table-container .ant-table-tbody td {
+    padding: 8px 4px;
+  }
+}
+
+/* Card improvements */
+.forecast-results-card {
+  margin: 8px 0;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.forecast-results-card .ant-card-head {
+  border-bottom: 1px solid #f0f0f0;
+  background: #fafafa;
+}
+
+.forecast-results-card .ant-card-body {
+  padding: 16px;
+}
+
+@media (max-width: 768px) {
+  .forecast-results-card .ant-card-body {
+    padding: 12px;
+  }
+}
+
+/* Tab content spacing */
+.forecast-tab-content {
+  padding: 16px 0;
+}
+
+@media (max-width: 768px) {
+  .forecast-tab-content {
+    padding: 8px 0;
+  }
+}
+
+/* Legend positioning improvements */
+.recharts-legend-wrapper {
+  padding-top: 16px !important;
+}
+
+/* Tooltip improvements */
+.recharts-tooltip-wrapper {
+  z-index: 1000;
+}
+
+.recharts-tooltip-content {
+  background: white !important;
+  border: 1px solid #d9d9d9 !important;
+  border-radius: 4px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15) !important;
+}

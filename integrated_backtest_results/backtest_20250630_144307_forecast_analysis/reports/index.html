@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>集成店铺级预测回测分析报告</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; line-height: 1.6; }
+        h1 { color: #333; border-bottom: 2px solid #333; }
+        h2 { color: #666; }
+        .section { margin: 20px 0; padding: 20px; border: 1px solid #ddd; border-radius: 5px; }
+        .plot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .plot-item { text-align: center; }
+        .plot-item img { max-width: 100%; height: auto; border: 1px solid #ccc; }
+        .file-link { display: inline-block; margin: 5px; padding: 10px; background: #f0f0f0; text-decoration: none; border-radius: 3px; }
+        .file-link:hover { background: #e0e0e0; }
+    </style>
+</head>
+<body>
+    <h1>集成店铺级预测回测分析报告</h1>
+    <p><em>生成时间: 2025-06-30 15:25:41</em></p>
+    
+    <div class="section">
+        <h2>📊 执行摘要</h2>
+        <p><a href="executive_summary.md" class="file-link">查看执行摘要 (Markdown)</a></p>
+    </div>
+    
+    <div class="section">
+        <h2>📈 性能分析图表</h2>
+        <div class="plot-grid">
+
+            <div class="plot-item">
+                <h3>Product Performance Analysis</h3>
+                <img src="product_performance_analysis.png" alt="Product Performance Analysis">
+            </div>
+
+            <div class="plot-item">
+                <h3>Shop Error Distribution</h3>
+                <img src="shop_error_distribution.png" alt="Shop Error Distribution">
+            </div>
+
+            <div class="plot-item">
+                <h3>Distribution Accuracy Analysis</h3>
+                <img src="distribution_accuracy_analysis.png" alt="Distribution Accuracy Analysis">
+            </div>
+
+            <div class="plot-item">
+                <h3>Time Series Performance</h3>
+                <img src="time_series_performance.png" alt="Time Series Performance">
+            </div>
+
+            <div class="plot-item">
+                <h3>Shop Performance Heatmap</h3>
+                <img src="shop_performance_heatmap.png" alt="Shop Performance Heatmap">
+            </div>
+
+        </div>
+    </div>
+    
+    <div class="section">
+        <h2>📋 详细数据文件</h2>
+        <p>以下文件包含完整的分析数据，可用于进一步分析：</p>
+        <a href="product_level_results.csv" class="file-link">产品级结果 (CSV)</a>
+        <a href="shop_level_results.csv" class="file-link">店铺级结果 (CSV)</a>
+    </div>
+    
+    <div class="section">
+        <h2>🔧 技术说明</h2>
+        <p>本报告基于集成的店铺级预测回测系统生成，结合了产品级总量预测和店铺级分布预测。</p>
+        <p>主要指标说明：</p>
+        <ul>
+            <li><strong>MAE (平均绝对误差)</strong>: 预测值与实际值之间的平均绝对差异</li>
+            <li><strong>MAPE (平均绝对百分比误差)</strong>: 预测误差相对于实际值的百分比</li>
+            <li><strong>分布准确度</strong>: 店铺销量分布预测的准确性指标</li>
+            <li><strong>百分比误差</strong>: 店铺销量占比预测的误差</li>
+        </ul>
+    </div>
+</body>
+</html>

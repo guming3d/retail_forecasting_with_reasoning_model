@@ -1,0 +1,464 @@
+.app-container {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafe 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  margin: 24px;
+  padding: 24px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  flex: 1;
+}
+
+.ant-layout-header {
+  display: flex;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 1000;
+}
+
+.ant-tabs-card > .ant-tabs-content {
+  margin-top: 16px;
+}
+
+.ant-tabs-card > .ant-tabs-content > .ant-tabs-tabpane {
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+/* Modern Corporate Tab Styling */
+.dmall-modern-tabs .ant-tabs-tab {
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  margin: 0 4px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  padding: 10px 16px;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.dmall-modern-tabs .ant-tabs-tab:hover {
+  background: var(--dmall-secondary);
+  color: var(--dmall-primary);
+}
+
+.dmall-modern-tabs .ant-tabs-tab-active {
+  background: var(--dmall-primary);
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+}
+
+.dmall-modern-tabs .ant-tabs-content-holder {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 0;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.1), 0 1px 2px rgba(16, 24, 40, 0.06);
+}
+
+/* DMALL Corporate color scheme - matching dmallplus.com */
+:root {
+  --dmall-primary: #0a63ff;
+  --dmall-primary-light: #4785ff;
+  --dmall-primary-dark: #0047d6;
+  --dmall-secondary: #f8fafe;
+  --dmall-accent: #00c6ff;
+  --dmall-neutral: #f5f7fa;
+  --success-color: #00b96b;
+  --warning-color: #ff9500;
+  --error-color: #ff4d4f;
+  --text-primary: #1d2939;
+  --text-secondary: #667085;
+  --text-tertiary: #98a2b3;
+  --border-color: #eaecf0;
+  --background-color: #ffffff;
+  --surface-color: #fcfcfd;
+}
+
+/* Enhanced form styling */
+.ant-form-item-label > label {
+  font-weight: 500;
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+.ant-btn-primary {
+  background: var(--dmall-primary);
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.05);
+  transition: all 0.2s ease;
+  height: 44px;
+  font-size: 14px;
+  padding: 0 20px;
+}
+
+.ant-btn-primary:hover {
+  background: var(--dmall-primary-dark);
+  box-shadow: 0 4px 8px rgba(10, 99, 255, 0.24);
+  transform: translateY(-1px);
+}
+
+.ant-input, .ant-select-selector {
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+  font-size: 14px;
+  background: var(--background-color);
+}
+
+.ant-input:focus, .ant-select-selector:focus, .ant-select-focused .ant-select-selector {
+  border-color: var(--dmall-primary);
+  box-shadow: 0 0 0 3px rgba(10, 99, 255, 0.1);
+  outline: none;
+}
+
+/* Loading states */
+.ant-spin-dot-item {
+  background-color: var(--dmall-primary);
+}
+
+/* Modern Corporate Card styling */
+.ant-card {
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.1), 0 1px 2px rgba(16, 24, 40, 0.06);
+  border: 1px solid var(--border-color);
+  transition: all 0.2s ease;
+  background: var(--background-color);
+}
+
+.ant-card:hover {
+  box-shadow: 0 4px 6px rgba(16, 24, 40, 0.1), 0 2px 4px rgba(16, 24, 40, 0.06);
+  transform: translateY(-1px);
+  border-color: var(--dmall-primary);
+}
+
+.ant-card-head {
+  background: var(--surface-color);
+  border-bottom: 1px solid var(--border-color);
+  border-radius: 12px 12px 0 0;
+  padding: 20px 24px;
+}
+
+.ant-card-head-title {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.ant-card-body {
+  padding: 24px;
+}
+
+/* Modern Status indicators */
+.status-pending { 
+  color: var(--warning-color); 
+  background: rgba(255, 149, 0, 0.1);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 12px;
+  border: 1px solid rgba(255, 149, 0, 0.2);
+}
+.status-running { 
+  color: var(--dmall-primary); 
+  background: rgba(10, 99, 255, 0.1);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 12px;
+  border: 1px solid rgba(10, 99, 255, 0.2);
+}
+.status-completed { 
+  color: var(--success-color); 
+  background: rgba(0, 185, 107, 0.1);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 12px;
+  border: 1px solid rgba(0, 185, 107, 0.2);
+}
+.status-failed { 
+  color: var(--error-color); 
+  background: rgba(255, 77, 79, 0.1);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 12px;
+  border: 1px solid rgba(255, 77, 79, 0.2);
+}
+
+/* Modern Corporate additional styling */
+.ant-alert {
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--surface-color);
+}
+
+.ant-alert-info {
+  background: var(--dmall-secondary);
+  border-color: rgba(10, 99, 255, 0.2);
+}
+
+.ant-statistic-title {
+  color: var(--text-secondary);
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.ant-statistic-content-value {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.ant-descriptions-item-label {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.ant-table-thead > tr > th {
+  background: var(--surface-color);
+  color: var(--text-primary);
+  font-weight: 600;
+  border-bottom: 1px solid var(--border-color);
+  font-size: 14px;
+}
+
+.ant-table-tbody > tr:hover > td {
+  background: var(--dmall-secondary);
+}
+
+.ant-input-number, .ant-picker {
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  background: var(--background-color);
+}
+
+.ant-input-number:focus, .ant-picker:focus {
+  border-color: var(--dmall-primary);
+  box-shadow: 0 0 0 3px rgba(10, 99, 255, 0.1);
+}
+
+/* Modern accent elements */
+.dmall-accent-dot {
+  width: 6px;
+  height: 6px;
+  background: var(--dmall-primary);
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+/* Professional Enhancement for DMALL */
+.dmall-header-badge {
+  background: linear-gradient(135deg, var(--dmall-primary), var(--dmall-primary-light));
+  color: white;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 4px rgba(10, 99, 255, 0.2);
+}
+
+.dmall-professional-card {
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 6px rgba(16, 24, 40, 0.04), 0 1px 3px rgba(16, 24, 40, 0.04);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.dmall-professional-card:hover {
+  border-color: var(--dmall-primary);
+  box-shadow: 0 8px 25px rgba(10, 99, 255, 0.12), 0 4px 10px rgba(10, 99, 255, 0.08);
+  transform: translateY(-2px);
+}
+
+.dmall-section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  position: relative;
+  padding-left: 16px;
+}
+
+.dmall-section-title::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 24px;
+  background: linear-gradient(135deg, var(--dmall-primary), var(--dmall-primary-light));
+  border-radius: 2px;
+}
+
+.dmall-form-section {
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  border: 1px solid var(--border-color);
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.1), 0 1px 2px rgba(16, 24, 40, 0.06);
+}
+
+.dmall-feature-highlight {
+  background: linear-gradient(135deg, var(--dmall-secondary), rgba(10, 99, 255, 0.04));
+  border: 1px solid rgba(10, 99, 255, 0.1);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+
+.dmall-feature-highlight h4 {
+  color: var(--dmall-primary);
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dmall-feature-highlight h4::before {
+  content: '✦';
+  color: var(--dmall-primary);
+  font-size: 16px;
+}
+
+.dmall-pro-button {
+  background: linear-gradient(135deg, var(--dmall-primary), var(--dmall-primary-light));
+  border: none;
+  border-radius: 12px;
+  padding: 12px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  box-shadow: 0 4px 12px rgba(10, 99, 255, 0.3);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.dmall-pro-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(10, 99, 255, 0.4);
+  background: linear-gradient(135deg, var(--dmall-primary-dark), var(--dmall-primary));
+}
+
+.dmall-pro-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.5s ease;
+}
+
+.dmall-pro-button:hover::before {
+  left: 100%;
+}
+
+/* Enhanced Typography */
+.dmall-text-primary {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.dmall-text-secondary {
+  color: var(--text-secondary);
+  font-weight: 400;
+}
+
+.dmall-text-accent {
+  color: var(--dmall-primary);
+  font-weight: 600;
+}
+
+/* Status Indicators Enhancement */
+.dmall-status-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dmall-status-indicator::before {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.8;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .main-content {
+    margin: 12px;
+    padding: 16px;
+  }
+  
+  .ant-layout-header {
+    padding: 0 16px;
+    flex-direction: column;
+    gap: 8px;
+    height: auto;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+  
+  .ant-layout-header .ant-typography {
+    font-size: 18px;
+  }
+  
+  .dmall-section-title {
+    font-size: 18px;
+  }
+  
+  .dmall-pro-button {
+    padding: 10px 24px;
+    font-size: 14px;
+  }
+}
+
+/* Clickable Job Items Styling */
+.clickable-job-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12) !important;
+  border-color: #40a9ff !important;
+}
+
+.clickable-job-item:hover .ant-typography {
+  color: #1890ff;
+}
+
+.clickable-job-item:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+}

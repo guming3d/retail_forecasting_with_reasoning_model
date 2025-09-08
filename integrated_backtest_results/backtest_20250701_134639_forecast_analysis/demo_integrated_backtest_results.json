@@ -1,0 +1,3135 @@
+{
+  "overall_summary": {
+    "total_windows_tested": 1,
+    "successful_windows": 1,
+    "failed_windows": 0,
+    "success_rate": 100.0,
+    "total_products": 1,
+    "total_shops_analyzed": 154
+  },
+  "product_level_analysis": {
+    "average_mae": 1001.3247274160385,
+    "median_mae": 1001.3247274160385,
+    "average_mape": 46.84176031122189,
+    "median_mape": 46.84176031122189,
+    "total_forecasts": 1
+  },
+  "shop_level_analysis": {
+    "overall_shop_mae": 12.13643305053711,
+    "overall_shop_mape": 141.43432927796985,
+    "total_shop_forecasts": 154,
+    "unique_shops": 154,
+    "per_shop_performance": {
+      "1011": {
+        "shop_name": "古城店",
+        "forecast_count": 1,
+        "average_mae": 4.260300299453736,
+        "average_mape": 28.0255263189634,
+        "total_actual_sales": 15.201499700546265,
+        "total_predicted_sales": 19.4618
+      },
+      "1012": {
+        "shop_name": "西门店",
+        "forecast_count": 1,
+        "average_mae": 2.8697652446746833,
+        "average_mape": 38.32007272641837,
+        "total_actual_sales": 7.488934755325317,
+        "total_predicted_sales": 10.3587
+      },
+      "1014": {
+        "shop_name": "八角北里店",
+        "forecast_count": 1,
+        "average_mae": 3.417,
+        "average_mape": 56.95,
+        "total_actual_sales": 6.0,
+        "total_predicted_sales": 9.417
+      },
+      "1016": {
+        "shop_name": "昌平店",
+        "forecast_count": 1,
+        "average_mae": 18.47959999999999,
+        "average_mape": 55.99878787878785,
+        "total_actual_sales": 33.0,
+        "total_predicted_sales": 51.47959999999999
+      },
+      "1021": {
+        "shop_name": "云岗店",
+        "forecast_count": 1,
+        "average_mae": 14.985661169433591,
+        "average_mape": 89.63660180541805,
+        "total_actual_sales": 16.718238830566406,
+        "total_predicted_sales": 31.703899999999997
+      },
+      "1023": {
+        "shop_name": "新隆店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1024": {
+        "shop_name": "北大地店",
+        "forecast_count": 1,
+        "average_mae": 10.636700000000001,
+        "average_mape": 177.27833333333336,
+        "total_actual_sales": 6.0,
+        "total_predicted_sales": 16.6367
+      },
+      "1025": {
+        "shop_name": "旧宫店",
+        "forecast_count": 1,
+        "average_mae": 10.703899999999997,
+        "average_mape": 50.97095238095237,
+        "total_actual_sales": 21.0,
+        "total_predicted_sales": 31.703899999999997
+      },
+      "1027": {
+        "shop_name": "建兴店",
+        "forecast_count": 1,
+        "average_mae": 14.017800000000001,
+        "average_mape": 77.87666666666667,
+        "total_actual_sales": 18.0,
+        "total_predicted_sales": 32.0178
+      },
+      "1028": {
+        "shop_name": "天通苑店",
+        "forecast_count": 1,
+        "average_mae": 23.562313383483882,
+        "average_mape": 57.327713992884,
+        "total_actual_sales": 41.10108661651611,
+        "total_predicted_sales": 64.6634
+      },
+      "1033": {
+        "shop_name": "榆垡店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1041": {
+        "shop_name": "宋庄店",
+        "forecast_count": 1,
+        "average_mae": 4.0313289276123,
+        "average_mape": 12.09782019284941,
+        "total_actual_sales": 33.322771072387695,
+        "total_predicted_sales": 37.354099999999995
+      },
+      "1129": {
+        "shop_name": "鼓楼店",
+        "forecast_count": 1,
+        "average_mae": 0.22908546524047324,
+        "average_mape": 0.4747316058205863,
+        "total_actual_sales": 48.25578546524048,
+        "total_predicted_sales": 48.026700000000005
+      },
+      "1154": {
+        "shop_name": "崇菜崇文门店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1156": {
+        "shop_name": "天东店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1163": {
+        "shop_name": "惠新店",
+        "forecast_count": 1,
+        "average_mae": 14.373711694335931,
+        "average_mape": 35.71562078931891,
+        "total_actual_sales": 40.24488830566406,
+        "total_predicted_sales": 54.618599999999994
+      },
+      "1164": {
+        "shop_name": "志新店",
+        "forecast_count": 1,
+        "average_mae": 9.659099999999999,
+        "average_mape": 80.49249999999999,
+        "total_actual_sales": 12.0,
+        "total_predicted_sales": 21.6591
+      },
+      "1166": {
+        "shop_name": "华天店",
+        "forecast_count": 1,
+        "average_mae": 7.130709836959838,
+        "average_mape": 48.0431911694903,
+        "total_actual_sales": 14.842290163040161,
+        "total_predicted_sales": 21.973
+      },
+      "1170": {
+        "shop_name": "新街口店",
+        "forecast_count": 1,
+        "average_mae": 20.448387682342528,
+        "average_mape": 64.5894681652392,
+        "total_actual_sales": 31.65901231765747,
+        "total_predicted_sales": 52.1074
+      },
+      "1171": {
+        "shop_name": "中关村店",
+        "forecast_count": 1,
+        "average_mae": 8.1479,
+        "average_mape": 74.07181818181819,
+        "total_actual_sales": 11.0,
+        "total_predicted_sales": 19.1479
+      },
+      "1248": {
+        "shop_name": "回龙观东店",
+        "forecast_count": 1,
+        "average_mae": 22.084699999999998,
+        "average_mape": 23.247052631578946,
+        "total_actual_sales": 95.0,
+        "total_predicted_sales": 117.0847
+      },
+      "1251": {
+        "shop_name": "交道口店",
+        "forecast_count": 1,
+        "average_mae": 9.717400000000001,
+        "average_mape": 88.34,
+        "total_actual_sales": 11.0,
+        "total_predicted_sales": 20.7174
+      },
+      "1252": {
+        "shop_name": "新兴里店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1264": {
+        "shop_name": "万源店",
+        "forecast_count": 1,
+        "average_mae": 2.6950000000000003,
+        "average_mape": 20.730769230769234,
+        "total_actual_sales": 13.0,
+        "total_predicted_sales": 15.695
+      },
+      "1267": {
+        "shop_name": "朝菜店",
+        "forecast_count": 1,
+        "average_mae": 8.814201983642576,
+        "average_mape": 37.47933550376798,
+        "total_actual_sales": 23.517498016357422,
+        "total_predicted_sales": 32.3317
+      },
+      "1279": {
+        "shop_name": "通州梨园店",
+        "forecast_count": 1,
+        "average_mae": 11.717400000000001,
+        "average_mape": 130.19333333333333,
+        "total_actual_sales": 9.0,
+        "total_predicted_sales": 20.7174
+      },
+      "1284": {
+        "shop_name": "总参店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1288": {
+        "shop_name": "天津杨柳青店(关店)",
+        "forecast_count": 1,
+        "average_mae": 7.530663623809815,
+        "average_mape": 31.56275390511216,
+        "total_actual_sales": 23.859336376190186,
+        "total_predicted_sales": 31.39
+      },
+      "1289": {
+        "shop_name": "水木天成店",
+        "forecast_count": 1,
+        "average_mae": 24.968400000000003,
+        "average_mape": 104.03500000000001,
+        "total_actual_sales": 24.0,
+        "total_predicted_sales": 48.9684
+      },
+      "1290": {
+        "shop_name": "中北店",
+        "forecast_count": 1,
+        "average_mae": 8.901200000000003,
+        "average_mape": 35.60480000000001,
+        "total_actual_sales": 25.0,
+        "total_predicted_sales": 33.9012
+      },
+      "1292": {
+        "shop_name": "新华联家园店",
+        "forecast_count": 1,
+        "average_mae": 11.065273332214346,
+        "average_mape": 27.379581065826592,
+        "total_actual_sales": 40.414326667785645,
+        "total_predicted_sales": 51.47959999999999
+      },
+      "1301": {
+        "shop_name": "西山枫林店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1309": {
+        "shop_name": "丰体时代店",
+        "forecast_count": 1,
+        "average_mae": 9.937100000000001,
+        "average_mape": 55.20611111111111,
+        "total_actual_sales": 18.0,
+        "total_predicted_sales": 27.9371
+      },
+      "1310": {
+        "shop_name": "密云果园店",
+        "forecast_count": 1,
+        "average_mae": 5.62296947937012,
+        "average_mape": 15.70142993983771,
+        "total_actual_sales": 35.81183052062988,
+        "total_predicted_sales": 41.4348
+      },
+      "1312": {
+        "shop_name": "开阳桥店",
+        "forecast_count": 1,
+        "average_mae": 1.2325758596420293,
+        "average_mape": 38.980596128607985,
+        "total_actual_sales": 3.162024140357971,
+        "total_predicted_sales": 4.3946000000000005
+      },
+      "1313": {
+        "shop_name": "玉蜓桥店",
+        "forecast_count": 1,
+        "average_mae": 20.47959999999999,
+        "average_mape": 66.06322580645158,
+        "total_actual_sales": 31.0,
+        "total_predicted_sales": 51.47959999999999
+      },
+      "1314": {
+        "shop_name": "枣园店",
+        "forecast_count": 1,
+        "average_mae": 8.9147,
+        "average_mape": 63.676428571428566,
+        "total_actual_sales": 14.0,
+        "total_predicted_sales": 22.9147
+      },
+      "1324": {
+        "shop_name": "白纸坊店",
+        "forecast_count": 1,
+        "average_mae": 21.7622,
+        "average_mape": 241.8022222222222,
+        "total_actual_sales": 9.0,
+        "total_predicted_sales": 30.7622
+      },
+      "1325": {
+        "shop_name": "马家堡店",
+        "forecast_count": 1,
+        "average_mae": 3.9864999999999995,
+        "average_mape": 56.94999999999999,
+        "total_actual_sales": 7.0,
+        "total_predicted_sales": 10.9865
+      },
+      "1328": {
+        "shop_name": "德胜门店",
+        "forecast_count": 1,
+        "average_mae": 9.49926329803467,
+        "average_mape": 60.84303783102229,
+        "total_actual_sales": 15.612736701965332,
+        "total_predicted_sales": 25.112000000000002
+      },
+      "1330": {
+        "shop_name": "三里河店",
+        "forecast_count": 1,
+        "average_mae": 10.663229922485357,
+        "average_mape": 28.539185199777506,
+        "total_actual_sales": 37.36347007751465,
+        "total_predicted_sales": 48.026700000000005
+      },
+      "1334": {
+        "shop_name": "安外店",
+        "forecast_count": 1,
+        "average_mae": 8.08637909317017,
+        "average_mape": 43.48656367273261,
+        "total_actual_sales": 18.595120906829834,
+        "total_predicted_sales": 26.681500000000003
+      },
+      "1335": {
+        "shop_name": "亦庄店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1336": {
+        "shop_name": "百旺店",
+        "forecast_count": 1,
+        "average_mae": 5.675287374114987,
+        "average_mape": 22.342936258391653,
+        "total_actual_sales": 25.40081262588501,
+        "total_predicted_sales": 31.076099999999997
+      },
+      "1339": {
+        "shop_name": "时代风帆店",
+        "forecast_count": 1,
+        "average_mae": 3.843435659790039,
+        "average_mape": 25.11316681428728,
+        "total_actual_sales": 15.304464340209961,
+        "total_predicted_sales": 19.1479
+      },
+      "1343": {
+        "shop_name": "鲁谷店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1345": {
+        "shop_name": "西安门店",
+        "forecast_count": 1,
+        "average_mae": 5.9147,
+        "average_mape": 34.79235294117647,
+        "total_actual_sales": 17.0,
+        "total_predicted_sales": 22.9147
+      },
+      "1347": {
+        "shop_name": "回龙观一店",
+        "forecast_count": 1,
+        "average_mae": 5.556000000000001,
+        "average_mape": 79.37142857142858,
+        "total_actual_sales": 7.0,
+        "total_predicted_sales": 12.556000000000001
+      },
+      "1352": {
+        "shop_name": "新龙店",
+        "forecast_count": 1,
+        "average_mae": 3.148277591133118,
+        "average_mape": 47.82710287152951,
+        "total_actual_sales": 6.582622408866882,
+        "total_predicted_sales": 9.7309
+      },
+      "1353": {
+        "shop_name": "房山北关店",
+        "forecast_count": 1,
+        "average_mae": 8.313587395858764,
+        "average_mape": 56.938040416870884,
+        "total_actual_sales": 14.601112604141235,
+        "total_predicted_sales": 22.9147
+      },
+      "1354": {
+        "shop_name": "良乡店",
+        "forecast_count": 1,
+        "average_mae": 3.950532759857179,
+        "average_mape": 31.140475173277814,
+        "total_actual_sales": 12.686167240142822,
+        "total_predicted_sales": 16.6367
+      },
+      "1356": {
+        "shop_name": "燕山店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1361": {
+        "shop_name": "华苑店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1370": {
+        "shop_name": "北太平庄店",
+        "forecast_count": 1,
+        "average_mae": 5.7757000000000005,
+        "average_mape": 41.255,
+        "total_actual_sales": 14.0,
+        "total_predicted_sales": 19.7757
+      },
+      "1373": {
+        "shop_name": "顺义仁和店",
+        "forecast_count": 1,
+        "average_mae": 11.551809889984128,
+        "average_mape": 27.019950839014378,
+        "total_actual_sales": 42.75289011001587,
+        "total_predicted_sales": 54.3047
+      },
+      "1378": {
+        "shop_name": "双峪环岛店",
+        "forecast_count": 1,
+        "average_mae": 12.798100000000002,
+        "average_mape": 106.65083333333334,
+        "total_actual_sales": 12.0,
+        "total_predicted_sales": 24.7981
+      },
+      "1387": {
+        "shop_name": "通州龙湖店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1389": {
+        "shop_name": "北七家店",
+        "forecast_count": 1,
+        "average_mae": 1.8204999999999991,
+        "average_mape": 6.501785714285711,
+        "total_actual_sales": 28.0,
+        "total_predicted_sales": 29.8205
+      },
+      "1391": {
+        "shop_name": "通州三间房店",
+        "forecast_count": 1,
+        "average_mae": 3.6143,
+        "average_mape": 45.17875,
+        "total_actual_sales": 8.0,
+        "total_predicted_sales": 11.6143
+      },
+      "1408": {
+        "shop_name": "甘露园店",
+        "forecast_count": 1,
+        "average_mae": 18.92502686157227,
+        "average_mape": 66.4645331865002,
+        "total_actual_sales": 28.473873138427734,
+        "total_predicted_sales": 47.398900000000005
+      },
+      "1411": {
+        "shop_name": "加州小镇店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1420": {
+        "shop_name": "西黄村二店",
+        "forecast_count": 1,
+        "average_mae": 11.376500000000007,
+        "average_mape": 36.69838709677421,
+        "total_actual_sales": 31.0,
+        "total_predicted_sales": 42.37650000000001
+      },
+      "1421": {
+        "shop_name": "静海店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1427": {
+        "shop_name": "兴华大街店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1429": {
+        "shop_name": "葛沽店",
+        "forecast_count": 1,
+        "average_mae": 3.9864999999999995,
+        "average_mape": 56.94999999999999,
+        "total_actual_sales": 7.0,
+        "total_predicted_sales": 10.9865
+      },
+      "1431": {
+        "shop_name": "温都水城店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1433": {
+        "shop_name": "明光桥西店",
+        "forecast_count": 1,
+        "average_mae": 7.579137984848021,
+        "average_mape": 53.82925022590136,
+        "total_actual_sales": 14.079962015151978,
+        "total_predicted_sales": 21.6591
+      },
+      "1434": {
+        "shop_name": "陶然亭店",
+        "forecast_count": 1,
+        "average_mae": 18.273400000000002,
+        "average_mape": 121.82266666666668,
+        "total_actual_sales": 15.0,
+        "total_predicted_sales": 33.2734
+      },
+      "1443": {
+        "shop_name": "高米店北店",
+        "forecast_count": 1,
+        "average_mae": 11.4707,
+        "average_mape": 47.794583333333335,
+        "total_actual_sales": 24.0,
+        "total_predicted_sales": 35.4707
+      },
+      "1447": {
+        "shop_name": "朝阳门店",
+        "forecast_count": 1,
+        "average_mae": 1.0224000000000002,
+        "average_mape": 25.560000000000006,
+        "total_actual_sales": 4.0,
+        "total_predicted_sales": 5.0224
+      },
+      "1450": {
+        "shop_name": "大成店",
+        "forecast_count": 1,
+        "average_mae": 8.403500000000001,
+        "average_mape": 70.02916666666667,
+        "total_actual_sales": 12.0,
+        "total_predicted_sales": 20.4035
+      },
+      "1451": {
+        "shop_name": "远洋一方店",
+        "forecast_count": 1,
+        "average_mae": 7.345200000000002,
+        "average_mape": 52.465714285714306,
+        "total_actual_sales": 14.0,
+        "total_predicted_sales": 21.345200000000002
+      },
+      "1452": {
+        "shop_name": "望京麒麟社店",
+        "forecast_count": 1,
+        "average_mae": 5.089600000000001,
+        "average_mape": 33.93066666666667,
+        "total_actual_sales": 15.0,
+        "total_predicted_sales": 20.0896
+      },
+      "1454": {
+        "shop_name": "西三旗店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1456": {
+        "shop_name": "田村店",
+        "forecast_count": 1,
+        "average_mae": 7.410462482452392,
+        "average_mape": 33.06760408879199,
+        "total_actual_sales": 22.410037517547607,
+        "total_predicted_sales": 29.8205
+      },
+      "1457": {
+        "shop_name": "太阳岛店",
+        "forecast_count": 1,
+        "average_mae": 1.3831193931579566,
+        "average_mape": 10.344807103429558,
+        "total_actual_sales": 13.370180606842041,
+        "total_predicted_sales": 14.753299999999998
+      },
+      "1468": {
+        "shop_name": "丁字沽店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1477": {
+        "shop_name": "联想桥店",
+        "forecast_count": 1,
+        "average_mae": 15.376500000000007,
+        "average_mape": 56.950000000000024,
+        "total_actual_sales": 27.0,
+        "total_predicted_sales": 42.37650000000001
+      },
+      "1482": {
+        "shop_name": "北苑东店",
+        "forecast_count": 1,
+        "average_mae": 8.999728702926632,
+        "average_mape": 31.052637880983845,
+        "total_actual_sales": 28.982171297073364,
+        "total_predicted_sales": 37.981899999999996
+      },
+      "1485": {
+        "shop_name": "泰河园店",
+        "forecast_count": 1,
+        "average_mae": 9.3811,
+        "average_mape": 156.35166666666666,
+        "total_actual_sales": 6.0,
+        "total_predicted_sales": 15.3811
+      },
+      "1490": {
+        "shop_name": "宣化店",
+        "forecast_count": 1,
+        "average_mae": 25.27636083984376,
+        "average_mape": 62.19173105427483,
+        "total_actual_sales": 40.64263916015625,
+        "total_predicted_sales": 65.91900000000001
+      },
+      "1492": {
+        "shop_name": "后沙峪店",
+        "forecast_count": 1,
+        "average_mae": 9.484200000000001,
+        "average_mape": 63.22800000000001,
+        "total_actual_sales": 15.0,
+        "total_predicted_sales": 24.4842
+      },
+      "1509": {
+        "shop_name": "南海家园店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1512": {
+        "shop_name": "三旗百汇店",
+        "forecast_count": 1,
+        "average_mae": 7.192700000000002,
+        "average_mape": 32.69409090909092,
+        "total_actual_sales": 22.0,
+        "total_predicted_sales": 29.192700000000002
+      },
+      "1516": {
+        "shop_name": "小汤山店",
+        "forecast_count": 1,
+        "average_mae": 7.899793923950195,
+        "average_mape": 105.593780599889,
+        "total_actual_sales": 7.481306076049805,
+        "total_predicted_sales": 15.3811
+      },
+      "1517": {
+        "shop_name": "天洋城店",
+        "forecast_count": 1,
+        "average_mae": 28.560299999999998,
+        "average_mape": 105.77888888888889,
+        "total_actual_sales": 27.0,
+        "total_predicted_sales": 55.5603
+      },
+      "1518": {
+        "shop_name": "西南角店",
+        "forecast_count": 1,
+        "average_mae": 14.107399999999998,
+        "average_mape": 37.12473684210526,
+        "total_actual_sales": 38.0,
+        "total_predicted_sales": 52.1074
+      },
+      "1526": {
+        "shop_name": "马驹桥店",
+        "forecast_count": 1,
+        "average_mae": 16.273400000000002,
+        "average_mape": 95.7258823529412,
+        "total_actual_sales": 17.0,
+        "total_predicted_sales": 33.2734
+      },
+      "1530": {
+        "shop_name": "安河桥北店",
+        "forecast_count": 1,
+        "average_mae": 2.7921400371551517,
+        "average_mape": 25.33826563706046,
+        "total_actual_sales": 11.019459962844849,
+        "total_predicted_sales": 13.8116
+      },
+      "1538": {
+        "shop_name": "冯村店",
+        "forecast_count": 1,
+        "average_mae": 4.393743905639649,
+        "average_mape": 27.993018534480303,
+        "total_actual_sales": 15.695856094360352,
+        "total_predicted_sales": 20.0896
+      },
+      "1539": {
+        "shop_name": "沙城店",
+        "forecast_count": 1,
+        "average_mae": 7.112726718139648,
+        "average_mape": 37.55206563197817,
+        "total_actual_sales": 18.94097328186035,
+        "total_predicted_sales": 26.0537
+      },
+      "1546": {
+        "shop_name": "梅江店",
+        "forecast_count": 1,
+        "average_mae": 1.078891781425475,
+        "average_mape": 16.71480328608472,
+        "total_actual_sales": 6.454708218574524,
+        "total_predicted_sales": 7.533599999999999
+      },
+      "1552": {
+        "shop_name": "杜家坎店",
+        "forecast_count": 1,
+        "average_mae": 2.6226946807861324,
+        "average_mape": 8.301661916166484,
+        "total_actual_sales": 31.592405319213867,
+        "total_predicted_sales": 34.2151
+      },
+      "1557": {
+        "shop_name": "石门营店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1562": {
+        "shop_name": "万寿路店",
+        "forecast_count": 1,
+        "average_mae": 5.308582262420654,
+        "average_mape": 31.26683305420055,
+        "total_actual_sales": 16.978317737579346,
+        "total_predicted_sales": 22.2869
+      },
+      "1565": {
+        "shop_name": "中信城店",
+        "forecast_count": 1,
+        "average_mae": 6.0448,
+        "average_mape": 151.12,
+        "total_actual_sales": 4.0,
+        "total_predicted_sales": 10.0448
+      },
+      "1571": {
+        "shop_name": "固安店",
+        "forecast_count": 1,
+        "average_mae": 12.944031928253175,
+        "average_mape": 57.46092536644471,
+        "total_actual_sales": 22.526668071746826,
+        "total_predicted_sales": 35.4707
+      },
+      "1573": {
+        "shop_name": "沙河店",
+        "forecast_count": 1,
+        "average_mae": 3.192700000000002,
+        "average_mape": 12.279615384615393,
+        "total_actual_sales": 26.0,
+        "total_predicted_sales": 29.192700000000002
+      },
+      "1574": {
+        "shop_name": "昌平西关店",
+        "forecast_count": 1,
+        "average_mae": 7.220146225738517,
+        "average_mape": 10.503000392513083,
+        "total_actual_sales": 68.74365377426147,
+        "total_predicted_sales": 75.96379999999999
+      },
+      "1575": {
+        "shop_name": "通州次渠店",
+        "forecast_count": 1,
+        "average_mae": 3.4826943012237557,
+        "average_mape": 20.971361940595553,
+        "total_actual_sales": 16.606905698776245,
+        "total_predicted_sales": 20.0896
+      },
+      "1579": {
+        "shop_name": "沁山水店",
+        "forecast_count": 1,
+        "average_mae": 22.076099999999997,
+        "average_mape": 245.28999999999996,
+        "total_actual_sales": 9.0,
+        "total_predicted_sales": 31.076099999999997
+      },
+      "1582": {
+        "shop_name": "光明楼店",
+        "forecast_count": 1,
+        "average_mae": 4.950600000000001,
+        "average_mape": 41.25500000000002,
+        "total_actual_sales": 12.0,
+        "total_predicted_sales": 16.9506
+      },
+      "1593": {
+        "shop_name": "大兴龙湖店",
+        "forecast_count": 1,
+        "average_mae": 34.927899999999994,
+        "average_mape": 74.31468085106381,
+        "total_actual_sales": 47.0,
+        "total_predicted_sales": 81.9279
+      },
+      "1621": {
+        "shop_name": "河滩店",
+        "forecast_count": 1,
+        "average_mae": 10.376081618881226,
+        "average_mape": 106.82104271352746,
+        "total_actual_sales": 9.713518381118774,
+        "total_predicted_sales": 20.0896
+      },
+      "1624": {
+        "shop_name": "密云新中街店",
+        "forecast_count": 1,
+        "average_mae": 0.9905452968597412,
+        "average_mape": 7.919829252699961,
+        "total_actual_sales": 12.507154703140259,
+        "total_predicted_sales": 13.4977
+      },
+      "1629": {
+        "shop_name": "港东店",
+        "forecast_count": 1,
+        "average_mae": 7.475300000000001,
+        "average_mape": 747.5300000000001,
+        "total_actual_sales": 1.0,
+        "total_predicted_sales": 8.4753
+      },
+      "1632": {
+        "shop_name": "紫竹院店",
+        "forecast_count": 1,
+        "average_mae": 2.082003984069825,
+        "average_mape": 11.561809706459476,
+        "total_actual_sales": 18.007596015930176,
+        "total_predicted_sales": 20.0896
+      },
+      "1633": {
+        "shop_name": "潘家园店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1635": {
+        "shop_name": "金宝街店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1647": {
+        "shop_name": "木樨园店",
+        "forecast_count": 1,
+        "average_mae": 7.3004,
+        "average_mape": 182.51,
+        "total_actual_sales": 4.0,
+        "total_predicted_sales": 11.3004
+      },
+      "1654": {
+        "shop_name": "燕郊方舟店",
+        "forecast_count": 1,
+        "average_mae": 8.5425,
+        "average_mape": 56.95,
+        "total_actual_sales": 15.0,
+        "total_predicted_sales": 23.5425
+      },
+      "1658": {
+        "shop_name": "温泉品超市",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1659": {
+        "shop_name": "康庄路店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1666": {
+        "shop_name": "樊羊路店",
+        "forecast_count": 1,
+        "average_mae": 9.345200000000002,
+        "average_mape": 77.87666666666668,
+        "total_actual_sales": 12.0,
+        "total_predicted_sales": 21.345200000000002
+      },
+      "1673": {
+        "shop_name": "华业玫瑰店",
+        "forecast_count": 1,
+        "average_mae": 9.2286,
+        "average_mape": 65.91857142857143,
+        "total_actual_sales": 14.0,
+        "total_predicted_sales": 23.2286
+      },
+      "1679": {
+        "shop_name": "密云万象汇店",
+        "forecast_count": 1,
+        "average_mae": 2.625455669593812,
+        "average_mape": 42.595142317020716,
+        "total_actual_sales": 6.163744330406189,
+        "total_predicted_sales": 8.789200000000001
+      },
+      "1691": {
+        "shop_name": "庞各庄店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1699": {
+        "shop_name": "怀柔万达店",
+        "forecast_count": 1,
+        "average_mae": 5.576186809158326,
+        "average_mape": 38.42091957167621,
+        "total_actual_sales": 14.513413190841675,
+        "total_predicted_sales": 20.0896
+      },
+      "1721": {
+        "shop_name": "广安门内店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1724": {
+        "shop_name": "昌平南环路店",
+        "forecast_count": 1,
+        "average_mae": 2.0350010021209712,
+        "average_mape": 9.895073866718443,
+        "total_actual_sales": 20.56579899787903,
+        "total_predicted_sales": 22.6008
+      },
+      "1737": {
+        "shop_name": "鲁谷东店",
+        "forecast_count": 1,
+        "average_mae": 1.418575934600831,
+        "average_mape": 19.246347690695924,
+        "total_actual_sales": 7.37062406539917,
+        "total_predicted_sales": 8.789200000000001
+      },
+      "1738": {
+        "shop_name": "京港城店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1740": {
+        "shop_name": "双井店",
+        "forecast_count": 1,
+        "average_mae": 5.651376118469237,
+        "average_mape": 46.16788874078446,
+        "total_actual_sales": 12.240923881530762,
+        "total_predicted_sales": 17.8923
+      },
+      "1748": {
+        "shop_name": "孙河店",
+        "forecast_count": 1,
+        "average_mae": 3.1057008159637434,
+        "average_mape": 12.05016437405169,
+        "total_actual_sales": 25.773099184036255,
+        "total_predicted_sales": 28.8788
+      },
+      "1754": {
+        "shop_name": "顺义马坡店",
+        "forecast_count": 1,
+        "average_mae": 2.0378166616439817,
+        "average_mape": 18.282968848799218,
+        "total_actual_sales": 11.145983338356018,
+        "total_predicted_sales": 13.1838
+      },
+      "1791": {
+        "shop_name": "涿州店",
+        "forecast_count": 1,
+        "average_mae": 10.0537,
+        "average_mape": 62.83562499999999,
+        "total_actual_sales": 16.0,
+        "total_predicted_sales": 26.0537
+      },
+      "1797": {
+        "shop_name": "洋桥店",
+        "forecast_count": 1,
+        "average_mae": 11.995267133331296,
+        "average_mape": 50.422881551831566,
+        "total_actual_sales": 23.7893328666687,
+        "total_predicted_sales": 35.7846
+      },
+      "1801": {
+        "shop_name": "十里堡店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1803": {
+        "shop_name": "白石桥店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1805": {
+        "shop_name": "酒仙桥店",
+        "forecast_count": 1,
+        "average_mae": 4.0838821846008315,
+        "average_mape": 31.73989080348954,
+        "total_actual_sales": 12.86671781539917,
+        "total_predicted_sales": 16.9506
+      },
+      "1806": {
+        "shop_name": "玉兴园店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1808": {
+        "shop_name": "公益西桥店",
+        "forecast_count": 1,
+        "average_mae": 3.904599476623533,
+        "average_mape": 35.99140254825926,
+        "total_actual_sales": 10.848700523376465,
+        "total_predicted_sales": 14.753299999999998
+      },
+      "1859": {
+        "shop_name": "天达路店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "1882": {
+        "shop_name": "京平店",
+        "forecast_count": 1,
+        "average_mae": 10.659099999999999,
+        "average_mape": 96.90090909090908,
+        "total_actual_sales": 11.0,
+        "total_predicted_sales": 21.6591
+      },
+      "1883": {
+        "shop_name": "北洼路二店",
+        "forecast_count": 1,
+        "average_mae": 4.9765358516693095,
+        "average_mape": 49.31821908365252,
+        "total_actual_sales": 10.090664148330688,
+        "total_predicted_sales": 15.067199999999998
+      },
+      "1888": {
+        "shop_name": "定福庄店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "1892": {
+        "shop_name": "窦店北路店",
+        "forecast_count": 1,
+        "average_mae": 5.823305606460572,
+        "average_mape": 90.72273155098688,
+        "total_actual_sales": 6.418794393539429,
+        "total_predicted_sales": 12.2421
+      },
+      "2048": {
+        "shop_name": "创新路店",
+        "forecast_count": 1,
+        "average_mae": 0.13900000000000023,
+        "average_mape": 4.633333333333342,
+        "total_actual_sales": 3.0,
+        "total_predicted_sales": 3.1390000000000002
+      },
+      "2062": {
+        "shop_name": "嘉华港湾店",
+        "forecast_count": 1,
+        "average_mae": 0.7514804939270014,
+        "average_mape": 14.602968119403483,
+        "total_actual_sales": 5.146080493927002,
+        "total_predicted_sales": 4.3946000000000005
+      },
+      "2065": {
+        "shop_name": "东坝恒大店",
+        "forecast_count": 1,
+        "average_mae": 11.931282299423223,
+        "average_mape": 88.41511900639661,
+        "total_actual_sales": 13.494617700576782,
+        "total_predicted_sales": 25.425900000000006
+      },
+      "2114": {
+        "shop_name": "昌平南邵店",
+        "forecast_count": 1,
+        "average_mae": 10.9147,
+        "average_mape": 90.95583333333333,
+        "total_actual_sales": 12.0,
+        "total_predicted_sales": 22.9147
+      },
+      "2116": {
+        "shop_name": "玉林里店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "2124": {
+        "shop_name": "门头沟龙湖店",
+        "forecast_count": 1,
+        "average_mae": 7.659099999999999,
+        "average_mape": 54.70785714285713,
+        "total_actual_sales": 14.0,
+        "total_predicted_sales": 21.6591
+      },
+      "2148": {
+        "shop_name": "复兴路店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "2155": {
+        "shop_name": "润旭广场店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "2175": {
+        "shop_name": "金街店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "2176": {
+        "shop_name": "新港店",
+        "forecast_count": 1,
+        "average_mae": 6.3004,
+        "average_mape": 126.00799999999998,
+        "total_actual_sales": 5.0,
+        "total_predicted_sales": 11.3004
+      },
+      "2212": {
+        "shop_name": "航天城品超",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "2218": {
+        "shop_name": "燕新大街店",
+        "forecast_count": 1,
+        "average_mae": 9.958417873382569,
+        "average_mape": 73.30946456713092,
+        "total_actual_sales": 13.584082126617432,
+        "total_predicted_sales": 23.5425
+      },
+      "2219": {
+        "shop_name": "晓月苑店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0.0,
+        "total_predicted_sales": 0.0
+      },
+      "2225": {
+        "shop_name": "温泉凯盛店",
+        "forecast_count": 1,
+        "average_mae": 3.742294372177124,
+        "average_mape": 32.15359455124045,
+        "total_actual_sales": 11.638805627822876,
+        "total_predicted_sales": 15.3811
+      },
+      "2238": {
+        "shop_name": "玉桥中路店",
+        "forecast_count": 1,
+        "average_mae": 0.03511591529845859,
+        "average_mape": 0.13143848535978137,
+        "total_actual_sales": 26.716615915298462,
+        "total_predicted_sales": 26.681500000000003
+      },
+      "2246": {
+        "shop_name": "朗清园店",
+        "forecast_count": 1,
+        "average_mae": 0.0,
+        "average_mape": Infinity,
+        "total_actual_sales": 0,
+        "total_predicted_sales": 0.0
+      },
+      "8501": {
+        "shop_name": "华贸品超市店",
+        "forecast_count": 1,
+        "average_mae": 12.13643305053711,
+        "average_mape": 141.43432927796985,
+        "total_actual_sales": 8.58096694946289,
+        "total_predicted_sales": 20.7174
+      }
+    }
+  },
+  "distribution_analysis": {
+    "average_percentage_mae": 0.11660046273061189,
+    "median_percentage_mae": 0.11660046273061189,
+    "average_distribution_accuracy": 91.02176436974288,
+    "median_distribution_accuracy": 91.02176436974288,
+    "total_distribution_forecasts": 1
+  },
+  "detailed_results": [
+    {
+      "window_start": "2025-04-15",
+      "window_end": "2025-04-28",
+      "product_info": {
+        "goods_name": "白猫生姜洗洁精 1.5kg 新老包装随机",
+        "category": "调料"
+      },
+      "total_actual_sales": 2137.6752725839615,
+      "total_predicted_sales": 3139.0,
+      "product_level_mae": 1001.3247274160385,
+      "product_level_mape": 46.84176031122189,
+      "shop_metrics": [
+        {
+          "shop_code": "1011",
+          "shop_name": "古城店",
+          "actual_sales": 15.201499700546265,
+          "predicted_sales": 19.4618,
+          "predicted_percentage": 0.62,
+          "actual_percentage": 0.7111229612611425,
+          "mae": 4.260300299453736,
+          "mse": 18.15015864152559,
+          "mape": 28.0255263189634,
+          "percentage_error": 0.0911229612611425
+        },
+        {
+          "shop_code": "1012",
+          "shop_name": "西门店",
+          "actual_sales": 7.488934755325317,
+          "predicted_sales": 10.3587,
+          "predicted_percentage": 0.33,
+          "actual_percentage": 0.35033079398784944,
+          "mae": 2.8697652446746833,
+          "mse": 8.235552559542745,
+          "mape": 38.32007272641837,
+          "percentage_error": 0.020330793987849427
+        },
+        {
+          "shop_code": "1014",
+          "shop_name": "八角北里店",
+          "actual_sales": 6.0,
+          "predicted_sales": 9.417,
+          "predicted_percentage": 0.3,
+          "actual_percentage": 0.28067873904661716,
+          "mae": 3.417,
+          "mse": 11.675888999999998,
+          "mape": 56.95,
+          "percentage_error": 0.019321260953382824
+        },
+        {
+          "shop_code": "1016",
+          "shop_name": "昌平店",
+          "actual_sales": 33.0,
+          "predicted_sales": 51.47959999999999,
+          "predicted_percentage": 1.64,
+          "actual_percentage": 1.5437330647563945,
+          "mae": 18.47959999999999,
+          "mse": 341.49561615999966,
+          "mape": 55.99878787878785,
+          "percentage_error": 0.09626693524360541
+        },
+        {
+          "shop_code": "1021",
+          "shop_name": "云岗店",
+          "actual_sales": 16.718238830566406,
+          "predicted_sales": 31.703899999999997,
+          "predicted_percentage": 1.01,
+          "actual_percentage": 0.7820756990072617,
+          "mae": 14.985661169433591,
+          "mse": 224.57004068506976,
+          "mape": 89.63660180541805,
+          "percentage_error": 0.2279243009927383
+        },
+        {
+          "shop_code": "1023",
+          "shop_name": "新隆店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1024",
+          "shop_name": "北大地店",
+          "actual_sales": 6.0,
+          "predicted_sales": 16.6367,
+          "predicted_percentage": 0.53,
+          "actual_percentage": 0.28067873904661716,
+          "mae": 10.636700000000001,
+          "mse": 113.13938689000003,
+          "mape": 177.27833333333336,
+          "percentage_error": 0.24932126095338286
+        },
+        {
+          "shop_code": "1025",
+          "shop_name": "旧宫店",
+          "actual_sales": 21.0,
+          "predicted_sales": 31.703899999999997,
+          "predicted_percentage": 1.01,
+          "actual_percentage": 0.9823755866631602,
+          "mae": 10.703899999999997,
+          "mse": 114.57347520999994,
+          "mape": 50.97095238095237,
+          "percentage_error": 0.027624413336839848
+        },
+        {
+          "shop_code": "1027",
+          "shop_name": "建兴店",
+          "actual_sales": 18.0,
+          "predicted_sales": 32.0178,
+          "predicted_percentage": 1.02,
+          "actual_percentage": 0.8420362171398516,
+          "mae": 14.017800000000001,
+          "mse": 196.49871684000004,
+          "mape": 77.87666666666667,
+          "percentage_error": 0.17796378286014847
+        },
+        {
+          "shop_code": "1028",
+          "shop_name": "天通苑店",
+          "actual_sales": 41.10108661651611,
+          "predicted_sales": 64.6634,
+          "predicted_percentage": 2.06,
+          "actual_percentage": 1.9227001941615893,
+          "mae": 23.562313383483882,
+          "mse": 555.1826119815037,
+          "mape": 57.327713992884,
+          "percentage_error": 0.13729980583841073
+        },
+        {
+          "shop_code": "1033",
+          "shop_name": "榆垡店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1041",
+          "shop_name": "宋庄店",
+          "actual_sales": 33.322771072387695,
+          "predicted_sales": 37.354099999999995,
+          "predicted_percentage": 1.19,
+          "actual_percentage": 1.5588322276894784,
+          "mae": 4.0313289276123,
+          "mse": 16.251612922603737,
+          "mape": 12.09782019284941,
+          "percentage_error": 0.36883222768947843
+        },
+        {
+          "shop_code": "1129",
+          "shop_name": "鼓楼店",
+          "actual_sales": 48.25578546524048,
+          "predicted_sales": 48.026700000000005,
+          "predicted_percentage": 1.53,
+          "actual_percentage": 2.257395502681296,
+          "mae": 0.22908546524047324,
+          "mse": 0.05248015038444407,
+          "mape": 0.4747316058205863,
+          "percentage_error": 0.7273955026812959
+        },
+        {
+          "shop_code": "1154",
+          "shop_name": "崇菜崇文门店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1156",
+          "shop_name": "天东店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1163",
+          "shop_name": "惠新店",
+          "actual_sales": 40.24488830566406,
+          "predicted_sales": 54.618599999999994,
+          "predicted_percentage": 1.74,
+          "actual_percentage": 1.8826474171176233,
+          "mae": 14.373711694335931,
+          "mse": 206.60358787188952,
+          "mape": 35.71562078931891,
+          "percentage_error": 0.1426474171176233
+        },
+        {
+          "shop_code": "1164",
+          "shop_name": "志新店",
+          "actual_sales": 12.0,
+          "predicted_sales": 21.6591,
+          "predicted_percentage": 0.69,
+          "actual_percentage": 0.5613574780932343,
+          "mae": 9.659099999999999,
+          "mse": 93.29821280999998,
+          "mape": 80.49249999999999,
+          "percentage_error": 0.12864252190676562
+        },
+        {
+          "shop_code": "1166",
+          "shop_name": "华天店",
+          "actual_sales": 14.842290163040161,
+          "predicted_sales": 21.973,
+          "predicted_percentage": 0.7,
+          "actual_percentage": 0.6943192145876871,
+          "mae": 7.130709836959838,
+          "mse": 50.8470227789158,
+          "mape": 48.0431911694903,
+          "percentage_error": 0.005680785412312872
+        },
+        {
+          "shop_code": "1170",
+          "shop_name": "新街口店",
+          "actual_sales": 31.65901231765747,
+          "predicted_sales": 52.1074,
+          "predicted_percentage": 1.66,
+          "actual_percentage": 1.4810019427969034,
+          "mae": 20.448387682342528,
+          "mse": 418.1365588073776,
+          "mape": 64.5894681652392,
+          "percentage_error": 0.17899805720309647
+        },
+        {
+          "shop_code": "1171",
+          "shop_name": "中关村店",
+          "actual_sales": 11.0,
+          "predicted_sales": 19.1479,
+          "predicted_percentage": 0.61,
+          "actual_percentage": 0.5145776882521315,
+          "mae": 8.1479,
+          "mse": 66.38827441,
+          "mape": 74.07181818181819,
+          "percentage_error": 0.09542231174786853
+        },
+        {
+          "shop_code": "1248",
+          "shop_name": "回龙观东店",
+          "actual_sales": 95.0,
+          "predicted_sales": 117.0847,
+          "predicted_percentage": 3.73,
+          "actual_percentage": 4.444080034904772,
+          "mae": 22.084699999999998,
+          "mse": 487.7339740899999,
+          "mape": 23.247052631578946,
+          "percentage_error": 0.714080034904772
+        },
+        {
+          "shop_code": "1251",
+          "shop_name": "交道口店",
+          "actual_sales": 11.0,
+          "predicted_sales": 20.7174,
+          "predicted_percentage": 0.66,
+          "actual_percentage": 0.5145776882521315,
+          "mae": 9.717400000000001,
+          "mse": 94.42786276000002,
+          "mape": 88.34,
+          "percentage_error": 0.14542231174786857
+        },
+        {
+          "shop_code": "1252",
+          "shop_name": "新兴里店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1264",
+          "shop_name": "万源店",
+          "actual_sales": 13.0,
+          "predicted_sales": 15.695,
+          "predicted_percentage": 0.5,
+          "actual_percentage": 0.6081372679343372,
+          "mae": 2.6950000000000003,
+          "mse": 7.263025000000002,
+          "mape": 20.730769230769234,
+          "percentage_error": 0.1081372679343372
+        },
+        {
+          "shop_code": "1267",
+          "shop_name": "朝菜店",
+          "actual_sales": 23.517498016357422,
+          "predicted_sales": 32.3317,
+          "predicted_percentage": 1.03,
+          "actual_percentage": 1.1001436147937538,
+          "mae": 8.814201983642576,
+          "mse": 77.69015660844872,
+          "mape": 37.47933550376798,
+          "percentage_error": 0.07014361479375375
+        },
+        {
+          "shop_code": "1279",
+          "shop_name": "通州梨园店",
+          "actual_sales": 9.0,
+          "predicted_sales": 20.7174,
+          "predicted_percentage": 0.66,
+          "actual_percentage": 0.4210181085699258,
+          "mae": 11.717400000000001,
+          "mse": 137.29746276000003,
+          "mape": 130.19333333333333,
+          "percentage_error": 0.23898189143007426
+        },
+        {
+          "shop_code": "1284",
+          "shop_name": "总参店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1288",
+          "shop_name": "天津杨柳青店(关店)",
+          "actual_sales": 23.859336376190186,
+          "predicted_sales": 31.39,
+          "predicted_percentage": 1.0,
+          "actual_percentage": 1.1161347414263576,
+          "mae": 7.530663623809815,
+          "mse": 56.710894614972375,
+          "mape": 31.56275390511216,
+          "percentage_error": 0.1161347414263576
+        },
+        {
+          "shop_code": "1289",
+          "shop_name": "水木天成店",
+          "actual_sales": 24.0,
+          "predicted_sales": 48.9684,
+          "predicted_percentage": 1.56,
+          "actual_percentage": 1.1227149561864687,
+          "mae": 24.968400000000003,
+          "mse": 623.4209985600002,
+          "mape": 104.03500000000001,
+          "percentage_error": 0.4372850438135314
+        },
+        {
+          "shop_code": "1290",
+          "shop_name": "中北店",
+          "actual_sales": 25.0,
+          "predicted_sales": 33.9012,
+          "predicted_percentage": 1.08,
+          "actual_percentage": 1.1694947460275715,
+          "mae": 8.901200000000003,
+          "mse": 79.23136144000006,
+          "mape": 35.60480000000001,
+          "percentage_error": 0.08949474602757146
+        },
+        {
+          "shop_code": "1292",
+          "shop_name": "新华联家园店",
+          "actual_sales": 40.414326667785645,
+          "predicted_sales": 51.47959999999999,
+          "predicted_percentage": 1.64,
+          "actual_percentage": 1.8905737080886915,
+          "mae": 11.065273332214346,
+          "mse": 122.44027391661398,
+          "mape": 27.379581065826592,
+          "percentage_error": 0.2505737080886916
+        },
+        {
+          "shop_code": "1301",
+          "shop_name": "西山枫林店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1309",
+          "shop_name": "丰体时代店",
+          "actual_sales": 18.0,
+          "predicted_sales": 27.9371,
+          "predicted_percentage": 0.89,
+          "actual_percentage": 0.8420362171398516,
+          "mae": 9.937100000000001,
+          "mse": 98.74595641000002,
+          "mape": 55.20611111111111,
+          "percentage_error": 0.04796378286014846
+        },
+        {
+          "shop_code": "1310",
+          "shop_name": "密云果园店",
+          "actual_sales": 35.81183052062988,
+          "predicted_sales": 41.4348,
+          "predicted_percentage": 1.32,
+          "actual_percentage": 1.6752699055802593,
+          "mae": 5.62296947937012,
+          "mse": 31.617785765927877,
+          "mape": 15.70142993983771,
+          "percentage_error": 0.3552699055802593
+        },
+        {
+          "shop_code": "1312",
+          "shop_name": "开阳桥店",
+          "actual_sales": 3.162024140357971,
+          "predicted_sales": 4.3946000000000005,
+          "predicted_percentage": 0.14,
+          "actual_percentage": 0.14791882475843984,
+          "mae": 1.2325758596420293,
+          "mse": 1.5192432497722876,
+          "mape": 38.980596128607985,
+          "percentage_error": 0.00791882475843983
+        },
+        {
+          "shop_code": "1313",
+          "shop_name": "玉蜓桥店",
+          "actual_sales": 31.0,
+          "predicted_sales": 51.47959999999999,
+          "predicted_percentage": 1.64,
+          "actual_percentage": 1.450173485074189,
+          "mae": 20.47959999999999,
+          "mse": 419.4140161599996,
+          "mape": 66.06322580645158,
+          "percentage_error": 0.18982651492581093
+        },
+        {
+          "shop_code": "1314",
+          "shop_name": "枣园店",
+          "actual_sales": 14.0,
+          "predicted_sales": 22.9147,
+          "predicted_percentage": 0.73,
+          "actual_percentage": 0.6549170577754401,
+          "mae": 8.9147,
+          "mse": 79.47187609,
+          "mape": 63.676428571428566,
+          "percentage_error": 0.07508294222455991
+        },
+        {
+          "shop_code": "1324",
+          "shop_name": "白纸坊店",
+          "actual_sales": 9.0,
+          "predicted_sales": 30.7622,
+          "predicted_percentage": 0.98,
+          "actual_percentage": 0.4210181085699258,
+          "mae": 21.7622,
+          "mse": 473.59334884,
+          "mape": 241.8022222222222,
+          "percentage_error": 0.5589818914300742
+        },
+        {
+          "shop_code": "1325",
+          "shop_name": "马家堡店",
+          "actual_sales": 7.0,
+          "predicted_sales": 10.9865,
+          "predicted_percentage": 0.35,
+          "actual_percentage": 0.32745852888772004,
+          "mae": 3.9864999999999995,
+          "mse": 15.892182249999996,
+          "mape": 56.94999999999999,
+          "percentage_error": 0.022541471112279943
+        },
+        {
+          "shop_code": "1328",
+          "shop_name": "德胜门店",
+          "actual_sales": 15.612736701965332,
+          "predicted_sales": 25.112000000000002,
+          "predicted_percentage": 0.8,
+          "actual_percentage": 0.7303605417624117,
+          "mae": 9.49926329803467,
+          "mse": 90.23600320538851,
+          "mape": 60.84303783102229,
+          "percentage_error": 0.06963945823758833
+        },
+        {
+          "shop_code": "1330",
+          "shop_name": "三里河店",
+          "actual_sales": 37.36347007751465,
+          "predicted_sales": 48.026700000000005,
+          "predicted_percentage": 1.53,
+          "actual_percentage": 1.7478552779604706,
+          "mae": 10.663229922485357,
+          "mse": 113.70447237978706,
+          "mape": 28.539185199777506,
+          "percentage_error": 0.21785527796047055
+        },
+        {
+          "shop_code": "1334",
+          "shop_name": "安外店",
+          "actual_sales": 18.595120906829834,
+          "predicted_sales": 26.681500000000003,
+          "predicted_percentage": 0.85,
+          "actual_percentage": 0.8698758480913978,
+          "mae": 8.08637909317017,
+          "mse": 65.38952683845962,
+          "mape": 43.48656367273261,
+          "percentage_error": 0.019875848091397863
+        },
+        {
+          "shop_code": "1335",
+          "shop_name": "亦庄店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1336",
+          "shop_name": "百旺店",
+          "actual_sales": 25.40081262588501,
+          "predicted_sales": 31.076099999999997,
+          "predicted_percentage": 0.99,
+          "actual_percentage": 1.188244676432133,
+          "mae": 5.675287374114987,
+          "mse": 32.20888677878899,
+          "mape": 22.342936258391653,
+          "percentage_error": 0.19824467643213306
+        },
+        {
+          "shop_code": "1339",
+          "shop_name": "时代风帆店",
+          "actual_sales": 15.304464340209961,
+          "predicted_sales": 19.1479,
+          "predicted_percentage": 0.61,
+          "actual_percentage": 0.715939625465675,
+          "mae": 3.843435659790039,
+          "mse": 14.771997670945693,
+          "mape": 25.11316681428728,
+          "percentage_error": 0.10593962546567504
+        },
+        {
+          "shop_code": "1343",
+          "shop_name": "鲁谷店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1345",
+          "shop_name": "西安门店",
+          "actual_sales": 17.0,
+          "predicted_sales": 22.9147,
+          "predicted_percentage": 0.73,
+          "actual_percentage": 0.7952564272987487,
+          "mae": 5.9147,
+          "mse": 34.983676089999996,
+          "mape": 34.79235294117647,
+          "percentage_error": 0.0652564272987487
+        },
+        {
+          "shop_code": "1347",
+          "shop_name": "回龙观一店",
+          "actual_sales": 7.0,
+          "predicted_sales": 12.556000000000001,
+          "predicted_percentage": 0.4,
+          "actual_percentage": 0.32745852888772004,
+          "mae": 5.556000000000001,
+          "mse": 30.86913600000001,
+          "mape": 79.37142857142858,
+          "percentage_error": 0.07254147111227999
+        },
+        {
+          "shop_code": "1352",
+          "shop_name": "新龙店",
+          "actual_sales": 6.582622408866882,
+          "predicted_sales": 9.7309,
+          "predicted_percentage": 0.31,
+          "actual_percentage": 0.30793369289012706,
+          "mae": 3.148277591133118,
+          "mse": 9.911651790830946,
+          "mape": 47.82710287152951,
+          "percentage_error": 0.0020663071098729335
+        },
+        {
+          "shop_code": "1353",
+          "shop_name": "房山北关店",
+          "actual_sales": 14.601112604141235,
+          "predicted_sales": 22.9147,
+          "predicted_percentage": 0.73,
+          "actual_percentage": 0.6830369790680052,
+          "mae": 8.313587395858764,
+          "mse": 69.11573538858171,
+          "mape": 56.938040416870884,
+          "percentage_error": 0.04696302093199478
+        },
+        {
+          "shop_code": "1354",
+          "shop_name": "良乡店",
+          "actual_sales": 12.686167240142822,
+          "predicted_sales": 16.6367,
+          "predicted_percentage": 0.53,
+          "actual_percentage": 0.5934562373829653,
+          "mae": 3.950532759857179,
+          "mse": 15.606709086704779,
+          "mape": 31.140475173277814,
+          "percentage_error": 0.06345623738296524
+        },
+        {
+          "shop_code": "1356",
+          "shop_name": "燕山店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1361",
+          "shop_name": "华苑店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1370",
+          "shop_name": "北太平庄店",
+          "actual_sales": 14.0,
+          "predicted_sales": 19.7757,
+          "predicted_percentage": 0.63,
+          "actual_percentage": 0.6549170577754401,
+          "mae": 5.7757000000000005,
+          "mse": 33.35871049000001,
+          "mape": 41.255,
+          "percentage_error": 0.024917057775440066
+        },
+        {
+          "shop_code": "1373",
+          "shop_name": "顺义仁和店",
+          "actual_sales": 42.75289011001587,
+          "predicted_sales": 54.3047,
+          "predicted_percentage": 1.73,
+          "actual_percentage": 1.9999712144463075,
+          "mae": 11.551809889984128,
+          "mse": 133.44431173433512,
+          "mape": 27.019950839014378,
+          "percentage_error": 0.26997121444630756
+        },
+        {
+          "shop_code": "1378",
+          "shop_name": "双峪环岛店",
+          "actual_sales": 12.0,
+          "predicted_sales": 24.7981,
+          "predicted_percentage": 0.79,
+          "actual_percentage": 0.5613574780932343,
+          "mae": 12.798100000000002,
+          "mse": 163.79136361000005,
+          "mape": 106.65083333333334,
+          "percentage_error": 0.2286425219067657
+        },
+        {
+          "shop_code": "1387",
+          "shop_name": "通州龙湖店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1389",
+          "shop_name": "北七家店",
+          "actual_sales": 28.0,
+          "predicted_sales": 29.8205,
+          "predicted_percentage": 0.95,
+          "actual_percentage": 1.3098341155508801,
+          "mae": 1.8204999999999991,
+          "mse": 3.314220249999997,
+          "mape": 6.501785714285711,
+          "percentage_error": 0.3598341155508802
+        },
+        {
+          "shop_code": "1391",
+          "shop_name": "通州三间房店",
+          "actual_sales": 8.0,
+          "predicted_sales": 11.6143,
+          "predicted_percentage": 0.37,
+          "actual_percentage": 0.37423831872882296,
+          "mae": 3.6143,
+          "mse": 13.06316449,
+          "mape": 45.17875,
+          "percentage_error": 0.004238318728822965
+        },
+        {
+          "shop_code": "1408",
+          "shop_name": "甘露园店",
+          "actual_sales": 28.473873138427734,
+          "predicted_sales": 47.398900000000005,
+          "predicted_percentage": 1.51,
+          "actual_percentage": 1.3320018013778734,
+          "mae": 18.92502686157227,
+          "mse": 358.156641711232,
+          "mape": 66.4645331865002,
+          "percentage_error": 0.17799819862212662
+        },
+        {
+          "shop_code": "1411",
+          "shop_name": "加州小镇店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1420",
+          "shop_name": "西黄村二店",
+          "actual_sales": 31.0,
+          "predicted_sales": 42.37650000000001,
+          "predicted_percentage": 1.35,
+          "actual_percentage": 1.450173485074189,
+          "mae": 11.376500000000007,
+          "mse": 129.42475225000015,
+          "mape": 36.69838709677421,
+          "percentage_error": 0.10017348507418888
+        },
+        {
+          "shop_code": "1421",
+          "shop_name": "静海店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1427",
+          "shop_name": "兴华大街店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1429",
+          "shop_name": "葛沽店",
+          "actual_sales": 7.0,
+          "predicted_sales": 10.9865,
+          "predicted_percentage": 0.35,
+          "actual_percentage": 0.32745852888772004,
+          "mae": 3.9864999999999995,
+          "mse": 15.892182249999996,
+          "mape": 56.94999999999999,
+          "percentage_error": 0.022541471112279943
+        },
+        {
+          "shop_code": "1431",
+          "shop_name": "温都水城店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1433",
+          "shop_name": "明光桥西店",
+          "actual_sales": 14.079962015151978,
+          "predicted_sales": 21.6591,
+          "predicted_percentage": 0.69,
+          "actual_percentage": 0.6586576640395206,
+          "mae": 7.579137984848021,
+          "mse": 57.44333259336612,
+          "mape": 53.82925022590136,
+          "percentage_error": 0.031342335960479306
+        },
+        {
+          "shop_code": "1434",
+          "shop_name": "陶然亭店",
+          "actual_sales": 15.0,
+          "predicted_sales": 33.2734,
+          "predicted_percentage": 1.06,
+          "actual_percentage": 0.701696847616543,
+          "mae": 18.273400000000002,
+          "mse": 333.9171475600001,
+          "mape": 121.82266666666668,
+          "percentage_error": 0.358303152383457
+        },
+        {
+          "shop_code": "1443",
+          "shop_name": "高米店北店",
+          "actual_sales": 24.0,
+          "predicted_sales": 35.4707,
+          "predicted_percentage": 1.13,
+          "actual_percentage": 1.1227149561864687,
+          "mae": 11.4707,
+          "mse": 131.57695849,
+          "mape": 47.794583333333335,
+          "percentage_error": 0.007285043813531233
+        },
+        {
+          "shop_code": "1447",
+          "shop_name": "朝阳门店",
+          "actual_sales": 4.0,
+          "predicted_sales": 5.0224,
+          "predicted_percentage": 0.16,
+          "actual_percentage": 0.18711915936441148,
+          "mae": 1.0224000000000002,
+          "mse": 1.0453017600000003,
+          "mape": 25.560000000000006,
+          "percentage_error": 0.027119159364411477
+        },
+        {
+          "shop_code": "1450",
+          "shop_name": "大成店",
+          "actual_sales": 12.0,
+          "predicted_sales": 20.4035,
+          "predicted_percentage": 0.65,
+          "actual_percentage": 0.5613574780932343,
+          "mae": 8.403500000000001,
+          "mse": 70.61881225000002,
+          "mape": 70.02916666666667,
+          "percentage_error": 0.08864252190676569
+        },
+        {
+          "shop_code": "1451",
+          "shop_name": "远洋一方店",
+          "actual_sales": 14.0,
+          "predicted_sales": 21.345200000000002,
+          "predicted_percentage": 0.68,
+          "actual_percentage": 0.6549170577754401,
+          "mae": 7.345200000000002,
+          "mse": 53.95196304000003,
+          "mape": 52.465714285714306,
+          "percentage_error": 0.02508294222455998
+        },
+        {
+          "shop_code": "1452",
+          "shop_name": "望京麒麟社店",
+          "actual_sales": 15.0,
+          "predicted_sales": 20.0896,
+          "predicted_percentage": 0.64,
+          "actual_percentage": 0.701696847616543,
+          "mae": 5.089600000000001,
+          "mse": 25.904028160000006,
+          "mape": 33.93066666666667,
+          "percentage_error": 0.06169684761654304
+        },
+        {
+          "shop_code": "1454",
+          "shop_name": "西三旗店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1456",
+          "shop_name": "田村店",
+          "actual_sales": 22.410037517547607,
+          "predicted_sales": 29.8205,
+          "predicted_percentage": 0.95,
+          "actual_percentage": 1.0483368454021076,
+          "mae": 7.410462482452392,
+          "mse": 54.91495420383446,
+          "mape": 33.06760408879199,
+          "percentage_error": 0.09833684540210763
+        },
+        {
+          "shop_code": "1457",
+          "shop_name": "太阳岛店",
+          "actual_sales": 13.370180606842041,
+          "predicted_sales": 14.753299999999998,
+          "predicted_percentage": 0.47,
+          "actual_percentage": 0.6254542389256599,
+          "mae": 1.3831193931579566,
+          "mse": 1.9130192557296342,
+          "mape": 10.344807103429558,
+          "percentage_error": 0.1554542389256599
+        },
+        {
+          "shop_code": "1468",
+          "shop_name": "丁字沽店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1477",
+          "shop_name": "联想桥店",
+          "actual_sales": 27.0,
+          "predicted_sales": 42.37650000000001,
+          "predicted_percentage": 1.35,
+          "actual_percentage": 1.2630543257097773,
+          "mae": 15.376500000000007,
+          "mse": 236.4367522500002,
+          "mape": 56.950000000000024,
+          "percentage_error": 0.08694567429022282
+        },
+        {
+          "shop_code": "1482",
+          "shop_name": "北苑东店",
+          "actual_sales": 28.982171297073364,
+          "predicted_sales": 37.981899999999996,
+          "predicted_percentage": 1.21,
+          "actual_percentage": 1.3557798824159357,
+          "mae": 8.999728702926632,
+          "mse": 80.99511672628147,
+          "mape": 31.052637880983845,
+          "percentage_error": 0.14577988241593576
+        },
+        {
+          "shop_code": "1485",
+          "shop_name": "泰河园店",
+          "actual_sales": 6.0,
+          "predicted_sales": 15.3811,
+          "predicted_percentage": 0.49,
+          "actual_percentage": 0.28067873904661716,
+          "mae": 9.3811,
+          "mse": 88.00503721,
+          "mape": 156.35166666666666,
+          "percentage_error": 0.20932126095338283
+        },
+        {
+          "shop_code": "1490",
+          "shop_name": "宣化店",
+          "actual_sales": 40.64263916015625,
+          "predicted_sales": 65.91900000000001,
+          "predicted_percentage": 2.1,
+          "actual_percentage": 1.9012541184998868,
+          "mae": 25.27636083984376,
+          "mse": 638.8944173059872,
+          "mape": 62.19173105427483,
+          "percentage_error": 0.1987458815001133
+        },
+        {
+          "shop_code": "1492",
+          "shop_name": "后沙峪店",
+          "actual_sales": 15.0,
+          "predicted_sales": 24.4842,
+          "predicted_percentage": 0.78,
+          "actual_percentage": 0.701696847616543,
+          "mae": 9.484200000000001,
+          "mse": 89.95004964000003,
+          "mape": 63.22800000000001,
+          "percentage_error": 0.07830315238345698
+        },
+        {
+          "shop_code": "1509",
+          "shop_name": "南海家园店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1512",
+          "shop_name": "三旗百汇店",
+          "actual_sales": 22.0,
+          "predicted_sales": 29.192700000000002,
+          "predicted_percentage": 0.93,
+          "actual_percentage": 1.029155376504263,
+          "mae": 7.192700000000002,
+          "mse": 51.73493329000003,
+          "mape": 32.69409090909092,
+          "percentage_error": 0.09915537650426287
+        },
+        {
+          "shop_code": "1516",
+          "shop_name": "小汤山店",
+          "actual_sales": 7.481306076049805,
+          "predicted_sales": 15.3811,
+          "predicted_percentage": 0.49,
+          "actual_percentage": 0.3499739259745758,
+          "mae": 7.899793923950195,
+          "mse": 62.406744040880426,
+          "mape": 105.593780599889,
+          "percentage_error": 0.14002607402542422
+        },
+        {
+          "shop_code": "1517",
+          "shop_name": "天洋城店",
+          "actual_sales": 27.0,
+          "predicted_sales": 55.5603,
+          "predicted_percentage": 1.77,
+          "actual_percentage": 1.2630543257097773,
+          "mae": 28.560299999999998,
+          "mse": 815.6907360899999,
+          "mape": 105.77888888888889,
+          "percentage_error": 0.5069456742902227
+        },
+        {
+          "shop_code": "1518",
+          "shop_name": "西南角店",
+          "actual_sales": 38.0,
+          "predicted_sales": 52.1074,
+          "predicted_percentage": 1.66,
+          "actual_percentage": 1.7776320139619088,
+          "mae": 14.107399999999998,
+          "mse": 199.01873475999994,
+          "mape": 37.12473684210526,
+          "percentage_error": 0.11763201396190892
+        },
+        {
+          "shop_code": "1526",
+          "shop_name": "马驹桥店",
+          "actual_sales": 17.0,
+          "predicted_sales": 33.2734,
+          "predicted_percentage": 1.06,
+          "actual_percentage": 0.7952564272987487,
+          "mae": 16.273400000000002,
+          "mse": 264.82354756000007,
+          "mape": 95.7258823529412,
+          "percentage_error": 0.2647435727012514
+        },
+        {
+          "shop_code": "1530",
+          "shop_name": "安河桥北店",
+          "actual_sales": 11.019459962844849,
+          "predicted_sales": 13.8116,
+          "predicted_percentage": 0.44,
+          "actual_percentage": 0.5154880212243292,
+          "mae": 2.7921400371551517,
+          "mse": 7.796045987084772,
+          "mape": 25.33826563706046,
+          "percentage_error": 0.07548802122432924
+        },
+        {
+          "shop_code": "1538",
+          "shop_name": "冯村店",
+          "actual_sales": 15.695856094360352,
+          "predicted_sales": 20.0896,
+          "predicted_percentage": 0.64,
+          "actual_percentage": 0.7342488494703708,
+          "mae": 4.393743905639649,
+          "mse": 19.30498550834556,
+          "mape": 27.993018534480303,
+          "percentage_error": 0.09424884947037082
+        },
+        {
+          "shop_code": "1539",
+          "shop_name": "沙城店",
+          "actual_sales": 18.94097328186035,
+          "predicted_sales": 26.0537,
+          "predicted_percentage": 0.83,
+          "actual_percentage": 0.8860547495113718,
+          "mae": 7.112726718139648,
+          "mse": 50.5908813669376,
+          "mape": 37.55206563197817,
+          "percentage_error": 0.05605474951137179
+        },
+        {
+          "shop_code": "1546",
+          "shop_name": "梅江店",
+          "actual_sales": 6.454708218574524,
+          "predicted_sales": 7.533599999999999,
+          "predicted_percentage": 0.24,
+          "actual_percentage": 0.3019498939505557,
+          "mae": 1.078891781425475,
+          "mse": 1.164007476027435,
+          "mape": 16.71480328608472,
+          "percentage_error": 0.06194989395055572
+        },
+        {
+          "shop_code": "1552",
+          "shop_name": "杜家坎店",
+          "actual_sales": 31.592405319213867,
+          "predicted_sales": 34.2151,
+          "predicted_percentage": 1.09,
+          "actual_percentage": 1.477886081407765,
+          "mae": 2.6226946807861324,
+          "mse": 6.878527388623873,
+          "mape": 8.301661916166484,
+          "percentage_error": 0.3878860814077649
+        },
+        {
+          "shop_code": "1557",
+          "shop_name": "石门营店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1562",
+          "shop_name": "万寿路店",
+          "actual_sales": 16.978317737579346,
+          "predicted_sales": 22.2869,
+          "predicted_percentage": 0.71,
+          "actual_percentage": 0.7942421356194308,
+          "mae": 5.308582262420654,
+          "mse": 28.181045636887184,
+          "mape": 31.26683305420055,
+          "percentage_error": 0.08424213561943084
+        },
+        {
+          "shop_code": "1565",
+          "shop_name": "中信城店",
+          "actual_sales": 4.0,
+          "predicted_sales": 10.0448,
+          "predicted_percentage": 0.32,
+          "actual_percentage": 0.18711915936441148,
+          "mae": 6.0448,
+          "mse": 36.53960704000001,
+          "mape": 151.12,
+          "percentage_error": 0.13288084063558853
+        },
+        {
+          "shop_code": "1571",
+          "shop_name": "固安店",
+          "actual_sales": 22.526668071746826,
+          "predicted_sales": 35.4707,
+          "predicted_percentage": 1.13,
+          "actual_percentage": 1.0537927982165984,
+          "mae": 12.944031928253175,
+          "mse": 167.5479625596376,
+          "mape": 57.46092536644471,
+          "percentage_error": 0.07620720178340146
+        },
+        {
+          "shop_code": "1573",
+          "shop_name": "沙河店",
+          "actual_sales": 26.0,
+          "predicted_sales": 29.192700000000002,
+          "predicted_percentage": 0.93,
+          "actual_percentage": 1.2162745358686744,
+          "mae": 3.192700000000002,
+          "mse": 10.193333290000014,
+          "mape": 12.279615384615393,
+          "percentage_error": 0.28627453586867435
+        },
+        {
+          "shop_code": "1574",
+          "shop_name": "昌平西关店",
+          "actual_sales": 68.74365377426147,
+          "predicted_sales": 75.96379999999999,
+          "predicted_percentage": 2.42,
+          "actual_percentage": 3.2158136764694896,
+          "mae": 7.220146225738517,
+          "mse": 52.13051152104616,
+          "mape": 10.503000392513083,
+          "percentage_error": 0.7958136764694896
+        },
+        {
+          "shop_code": "1575",
+          "shop_name": "通州次渠店",
+          "actual_sales": 16.606905698776245,
+          "predicted_sales": 20.0896,
+          "predicted_percentage": 0.64,
+          "actual_percentage": 0.7768675584997662,
+          "mae": 3.4826943012237557,
+          "mse": 12.129159595776423,
+          "mape": 20.971361940595553,
+          "percentage_error": 0.13686755849976617
+        },
+        {
+          "shop_code": "1579",
+          "shop_name": "沁山水店",
+          "actual_sales": 9.0,
+          "predicted_sales": 31.076099999999997,
+          "predicted_percentage": 0.99,
+          "actual_percentage": 0.4210181085699258,
+          "mae": 22.076099999999997,
+          "mse": 487.35419120999984,
+          "mape": 245.28999999999996,
+          "percentage_error": 0.5689818914300742
+        },
+        {
+          "shop_code": "1582",
+          "shop_name": "光明楼店",
+          "actual_sales": 12.0,
+          "predicted_sales": 16.9506,
+          "predicted_percentage": 0.54,
+          "actual_percentage": 0.5613574780932343,
+          "mae": 4.950600000000001,
+          "mse": 24.508440360000016,
+          "mape": 41.25500000000002,
+          "percentage_error": 0.021357478093234294
+        },
+        {
+          "shop_code": "1593",
+          "shop_name": "大兴龙湖店",
+          "actual_sales": 47.0,
+          "predicted_sales": 81.9279,
+          "predicted_percentage": 2.61,
+          "actual_percentage": 2.1986501225318347,
+          "mae": 34.927899999999994,
+          "mse": 1219.9581984099996,
+          "mape": 74.31468085106381,
+          "percentage_error": 0.4113498774681652
+        },
+        {
+          "shop_code": "1621",
+          "shop_name": "河滩店",
+          "actual_sales": 9.713518381118774,
+          "predicted_sales": 20.0896,
+          "predicted_percentage": 0.64,
+          "actual_percentage": 0.45439634848642596,
+          "mae": 10.376081618881226,
+          "mse": 107.66306976168485,
+          "mape": 106.82104271352746,
+          "percentage_error": 0.18560365151357405
+        },
+        {
+          "shop_code": "1624",
+          "shop_name": "密云新中街店",
+          "actual_sales": 12.507154703140259,
+          "predicted_sales": 13.4977,
+          "predicted_percentage": 0.43,
+          "actual_percentage": 0.5850820685230627,
+          "mae": 0.9905452968597412,
+          "mse": 0.981179985130953,
+          "mape": 7.919829252699961,
+          "percentage_error": 0.15508206852306267
+        },
+        {
+          "shop_code": "1629",
+          "shop_name": "港东店",
+          "actual_sales": 1.0,
+          "predicted_sales": 8.4753,
+          "predicted_percentage": 0.27,
+          "actual_percentage": 0.04677978984110287,
+          "mae": 7.475300000000001,
+          "mse": 55.88011009000001,
+          "mape": 747.5300000000001,
+          "percentage_error": 0.22322021015889715
+        },
+        {
+          "shop_code": "1632",
+          "shop_name": "紫竹院店",
+          "actual_sales": 18.007596015930176,
+          "predicted_sales": 20.0896,
+          "predicted_percentage": 0.64,
+          "actual_percentage": 0.8423915571686948,
+          "mae": 2.082003984069825,
+          "mse": 4.3347405896826245,
+          "mape": 11.561809706459476,
+          "percentage_error": 0.20239155716869484
+        },
+        {
+          "shop_code": "1633",
+          "shop_name": "潘家园店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1635",
+          "shop_name": "金宝街店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1647",
+          "shop_name": "木樨园店",
+          "actual_sales": 4.0,
+          "predicted_sales": 11.3004,
+          "predicted_percentage": 0.36,
+          "actual_percentage": 0.18711915936441148,
+          "mae": 7.3004,
+          "mse": 53.29584016,
+          "mape": 182.51,
+          "percentage_error": 0.1728808406355885
+        },
+        {
+          "shop_code": "1654",
+          "shop_name": "燕郊方舟店",
+          "actual_sales": 15.0,
+          "predicted_sales": 23.5425,
+          "predicted_percentage": 0.75,
+          "actual_percentage": 0.701696847616543,
+          "mae": 8.5425,
+          "mse": 72.97430625000001,
+          "mape": 56.95,
+          "percentage_error": 0.04830315238345695
+        },
+        {
+          "shop_code": "1658",
+          "shop_name": "温泉品超市",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1659",
+          "shop_name": "康庄路店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1666",
+          "shop_name": "樊羊路店",
+          "actual_sales": 12.0,
+          "predicted_sales": 21.345200000000002,
+          "predicted_percentage": 0.68,
+          "actual_percentage": 0.5613574780932343,
+          "mae": 9.345200000000002,
+          "mse": 87.33276304000003,
+          "mape": 77.87666666666668,
+          "percentage_error": 0.11864252190676572
+        },
+        {
+          "shop_code": "1673",
+          "shop_name": "华业玫瑰店",
+          "actual_sales": 14.0,
+          "predicted_sales": 23.2286,
+          "predicted_percentage": 0.74,
+          "actual_percentage": 0.6549170577754401,
+          "mae": 9.2286,
+          "mse": 85.16705796000001,
+          "mape": 65.91857142857143,
+          "percentage_error": 0.08508294222455992
+        },
+        {
+          "shop_code": "1679",
+          "shop_name": "密云万象汇店",
+          "actual_sales": 6.163744330406189,
+          "predicted_sales": 8.789200000000001,
+          "predicted_percentage": 0.28,
+          "actual_percentage": 0.28833866441069084,
+          "mae": 2.625455669593812,
+          "mse": 6.893017473002292,
+          "mape": 42.595142317020716,
+          "percentage_error": 0.00833866441069081
+        },
+        {
+          "shop_code": "1691",
+          "shop_name": "庞各庄店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1699",
+          "shop_name": "怀柔万达店",
+          "actual_sales": 14.513413190841675,
+          "predicted_sales": 20.0896,
+          "predicted_percentage": 0.64,
+          "actual_percentage": 0.6789344189446638,
+          "mae": 5.576186809158326,
+          "mse": 31.093859330631314,
+          "mape": 38.42091957167621,
+          "percentage_error": 0.03893441894466376
+        },
+        {
+          "shop_code": "1721",
+          "shop_name": "广安门内店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1724",
+          "shop_name": "昌平南环路店",
+          "actual_sales": 20.56579899787903,
+          "predicted_sales": 22.6008,
+          "predicted_percentage": 0.72,
+          "actual_percentage": 0.9620637550351449,
+          "mae": 2.0350010021209712,
+          "mse": 4.141229078633357,
+          "mape": 9.895073866718443,
+          "percentage_error": 0.24206375503514488
+        },
+        {
+          "shop_code": "1737",
+          "shop_name": "鲁谷东店",
+          "actual_sales": 7.37062406539917,
+          "predicted_sales": 8.789200000000001,
+          "predicted_percentage": 0.28,
+          "actual_percentage": 0.34479624477714843,
+          "mae": 1.418575934600831,
+          "mse": 2.0123576822286213,
+          "mape": 19.246347690695924,
+          "percentage_error": 0.0647962447771484
+        },
+        {
+          "shop_code": "1738",
+          "shop_name": "京港城店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1740",
+          "shop_name": "双井店",
+          "actual_sales": 12.240923881530762,
+          "predicted_sales": 17.8923,
+          "predicted_percentage": 0.57,
+          "actual_percentage": 0.5726278466389462,
+          "mae": 5.651376118469237,
+          "mse": 31.93805203240442,
+          "mape": 46.16788874078446,
+          "percentage_error": 0.0026278466389462185
+        },
+        {
+          "shop_code": "1748",
+          "shop_name": "孙河店",
+          "actual_sales": 25.773099184036255,
+          "predicted_sales": 28.8788,
+          "predicted_percentage": 0.92,
+          "actual_percentage": 1.2056601633831159,
+          "mae": 3.1057008159637434,
+          "mse": 9.645377558277861,
+          "mape": 12.05016437405169,
+          "percentage_error": 0.28566016338311584
+        },
+        {
+          "shop_code": "1754",
+          "shop_name": "顺义马坡店",
+          "actual_sales": 11.145983338356018,
+          "predicted_sales": 13.1838,
+          "predicted_percentage": 0.42,
+          "actual_percentage": 0.5214067581407287,
+          "mae": 2.0378166616439817,
+          "mse": 4.152696746473822,
+          "mape": 18.282968848799218,
+          "percentage_error": 0.10140675814072869
+        },
+        {
+          "shop_code": "1791",
+          "shop_name": "涿州店",
+          "actual_sales": 16.0,
+          "predicted_sales": 26.0537,
+          "predicted_percentage": 0.83,
+          "actual_percentage": 0.7484766374576459,
+          "mae": 10.0537,
+          "mse": 101.07688368999999,
+          "mape": 62.83562499999999,
+          "percentage_error": 0.08152336254235404
+        },
+        {
+          "shop_code": "1797",
+          "shop_name": "洋桥店",
+          "actual_sales": 23.7893328666687,
+          "predicted_sales": 35.7846,
+          "predicted_percentage": 1.14,
+          "actual_percentage": 1.1128599919628028,
+          "mae": 11.995267133331296,
+          "mse": 143.886433599978,
+          "mape": 50.422881551831566,
+          "percentage_error": 0.027140008037197072
+        },
+        {
+          "shop_code": "1801",
+          "shop_name": "十里堡店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1803",
+          "shop_name": "白石桥店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1805",
+          "shop_name": "酒仙桥店",
+          "actual_sales": 12.86671781539917,
+          "predicted_sales": 16.9506,
+          "predicted_percentage": 0.54,
+          "actual_percentage": 0.6019023553491474,
+          "mae": 4.0838821846008315,
+          "mse": 16.67809369770006,
+          "mape": 31.73989080348954,
+          "percentage_error": 0.06190235534914734
+        },
+        {
+          "shop_code": "1806",
+          "shop_name": "玉兴园店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1808",
+          "shop_name": "公益西桥店",
+          "actual_sales": 10.848700523376465,
+          "predicted_sales": 14.753299999999998,
+          "predicted_percentage": 0.47,
+          "actual_percentage": 0.5074999305326137,
+          "mae": 3.904599476623533,
+          "mse": 15.245897072848766,
+          "mape": 35.99140254825926,
+          "percentage_error": 0.03749993053261369
+        },
+        {
+          "shop_code": "1859",
+          "shop_name": "天达路店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1882",
+          "shop_name": "京平店",
+          "actual_sales": 11.0,
+          "predicted_sales": 21.6591,
+          "predicted_percentage": 0.69,
+          "actual_percentage": 0.5145776882521315,
+          "mae": 10.659099999999999,
+          "mse": 113.61641280999997,
+          "mape": 96.90090909090908,
+          "percentage_error": 0.1754223117478685
+        },
+        {
+          "shop_code": "1883",
+          "shop_name": "北洼路二店",
+          "actual_sales": 10.090664148330688,
+          "predicted_sales": 15.067199999999998,
+          "predicted_percentage": 0.48,
+          "actual_percentage": 0.47203914821606086,
+          "mae": 4.9765358516693095,
+          "mse": 24.765909082949978,
+          "mape": 49.31821908365252,
+          "percentage_error": 0.007960851783939127
+        },
+        {
+          "shop_code": "1888",
+          "shop_name": "定福庄店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "1892",
+          "shop_name": "窦店北路店",
+          "actual_sales": 6.418794393539429,
+          "predicted_sales": 12.2421,
+          "predicted_percentage": 0.39,
+          "actual_percentage": 0.3002698527630238,
+          "mae": 5.823305606460572,
+          "mse": 33.91088818623513,
+          "mape": 90.72273155098688,
+          "percentage_error": 0.0897301472369762
+        },
+        {
+          "shop_code": "2048",
+          "shop_name": "创新路店",
+          "actual_sales": 3.0,
+          "predicted_sales": 3.1390000000000002,
+          "predicted_percentage": 0.1,
+          "actual_percentage": 0.14033936952330858,
+          "mae": 0.13900000000000023,
+          "mse": 0.019321000000000064,
+          "mape": 4.633333333333342,
+          "percentage_error": 0.04033936952330858
+        },
+        {
+          "shop_code": "2062",
+          "shop_name": "嘉华港湾店",
+          "actual_sales": 5.146080493927002,
+          "predicted_sales": 4.3946000000000005,
+          "predicted_percentage": 0.14,
+          "actual_percentage": 0.240732564011304,
+          "mae": 0.7514804939270014,
+          "mse": 0.5647229327527701,
+          "mape": 14.602968119403483,
+          "percentage_error": 0.10073256401130398
+        },
+        {
+          "shop_code": "2065",
+          "shop_name": "东坝恒大店",
+          "actual_sales": 13.494617700576782,
+          "predicted_sales": 25.425900000000006,
+          "predicted_percentage": 0.81,
+          "actual_percentage": 0.6312753800190087,
+          "mae": 11.931282299423223,
+          "mse": 142.35549730852992,
+          "mape": 88.41511900639661,
+          "percentage_error": 0.17872461998099132
+        },
+        {
+          "shop_code": "2114",
+          "shop_name": "昌平南邵店",
+          "actual_sales": 12.0,
+          "predicted_sales": 22.9147,
+          "predicted_percentage": 0.73,
+          "actual_percentage": 0.5613574780932343,
+          "mae": 10.9147,
+          "mse": 119.13067609,
+          "mape": 90.95583333333333,
+          "percentage_error": 0.16864252190676565
+        },
+        {
+          "shop_code": "2116",
+          "shop_name": "玉林里店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "2124",
+          "shop_name": "门头沟龙湖店",
+          "actual_sales": 14.0,
+          "predicted_sales": 21.6591,
+          "predicted_percentage": 0.69,
+          "actual_percentage": 0.6549170577754401,
+          "mae": 7.659099999999999,
+          "mse": 58.66181280999998,
+          "mape": 54.70785714285713,
+          "percentage_error": 0.03508294222455988
+        },
+        {
+          "shop_code": "2148",
+          "shop_name": "复兴路店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "2155",
+          "shop_name": "润旭广场店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "2175",
+          "shop_name": "金街店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "2176",
+          "shop_name": "新港店",
+          "actual_sales": 5.0,
+          "predicted_sales": 11.3004,
+          "predicted_percentage": 0.36,
+          "actual_percentage": 0.23389894920551432,
+          "mae": 6.3004,
+          "mse": 39.69504016,
+          "mape": 126.00799999999998,
+          "percentage_error": 0.12610105079448566
+        },
+        {
+          "shop_code": "2212",
+          "shop_name": "航天城品超",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "2218",
+          "shop_name": "燕新大街店",
+          "actual_sales": 13.584082126617432,
+          "predicted_sales": 23.5425,
+          "predicted_percentage": 0.75,
+          "actual_percentage": 0.6354605070674452,
+          "mae": 9.958417873382569,
+          "mse": 99.1700865409054,
+          "mape": 73.30946456713092,
+          "percentage_error": 0.11453949293255483
+        },
+        {
+          "shop_code": "2219",
+          "shop_name": "晓月苑店",
+          "actual_sales": 0.0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "2225",
+          "shop_name": "温泉凯盛店",
+          "actual_sales": 11.638805627822876,
+          "predicted_sales": 15.3811,
+          "predicted_percentage": 0.49,
+          "actual_percentage": 0.5444608812709995,
+          "mae": 3.742294372177124,
+          "mse": 14.004767168028575,
+          "mape": 32.15359455124045,
+          "percentage_error": 0.05446088127099946
+        },
+        {
+          "shop_code": "2238",
+          "shop_name": "玉桥中路店",
+          "actual_sales": 26.716615915298462,
+          "predicted_sales": 26.681500000000003,
+          "predicted_percentage": 0.85,
+          "actual_percentage": 1.2497976777831261,
+          "mae": 0.03511591529845859,
+          "mse": 0.001233127507248518,
+          "mape": 0.13143848535978137,
+          "percentage_error": 0.39979767778312614
+        },
+        {
+          "shop_code": "2246",
+          "shop_name": "朗清园店",
+          "actual_sales": 0,
+          "predicted_sales": 0.0,
+          "predicted_percentage": 0.0,
+          "actual_percentage": 0.0,
+          "mae": 0.0,
+          "mse": 0.0,
+          "mape": Infinity,
+          "percentage_error": 0.0
+        },
+        {
+          "shop_code": "8501",
+          "shop_name": "华贸品超市店",
+          "actual_sales": 8.58096694946289,
+          "predicted_sales": 20.7174,
+          "predicted_percentage": 0.66,
+          "actual_percentage": 0.40141583052932356,
+          "mae": 12.13643305053711,
+          "mse": 147.29300719016953,
+          "mape": 141.43432927796985,
+          "percentage_error": 0.2585841694706765
+        }
+      ],
+      "percentage_mae": 0.11660046273061189,
+      "percentage_mse": 0.03600351657454943,
+      "distribution_accuracy": 91.02176436974288,
+      "has_product_forecast": true,
+      "has_percentage_forecast": true,
+      "has_error": false,
+      "error_message": null
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+window_start,window_end,goods_name,total_actual_sales,total_predicted_sales,product_level_mae,product_level_mape,distribution_accuracy,percentage_mae
+2025-04-15,2025-04-28,白猫生姜洗洁精 1.5kg 新老包装随机,2137.6752725839615,3139.0,1001.3247274160385,46.84176031122189,91.02176436974288,0.11660046273061189
